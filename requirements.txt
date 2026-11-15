@@ -1,0 +1,24 @@
+# Tested with Python 3.12 on Apple M2 Max (MPS). CUDA and CPU also work, CPU is slow.
+torch==2.14.0
+torchaudio==2.11.0
+torchvision==0.29.0
+transformers==5.17.0
+diffusers==0.40.0
+accelerate==1.15.0
+huggingface_hub==1.33.0
+laion_clap==1.1.7
+torchlibrosa==0.1.0
+timm==1.0.30
+ftfy==6.3.1
+regex
+iopath==0.1.10
+av==18.1.0
+setuptools<81          # ImageBind still imports pkg_resources
+imagebind @ git+https://github.com/facebookresearch/ImageBind.git@53680b02d7e37b19b124fa37bae4b6c98c38f5be
+pytorchvideo @ git+https://github.com/facebookresearch/pytorchvideo.git@f3142bb05cdb56af0704ab6f0adfb0c7bbafe4a0
+numpy==2.5.3
+pandas==3.0.6
+scikit-learn==1.9.1
+soundfile==0.14.0
+matplotlib==3.11.2
+tabulate

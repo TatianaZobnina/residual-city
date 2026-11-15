@@ -1,0 +1,1043 @@
+frag,rec,sound_type,start,top_ast,top_clap,top_ib,ast_conf,consensus,unanimous,nothing_found,doubt,residual
+0,rec04,birds,0.0,Bird,"Bird vocalization, bird call, bird song","Livestock, farm animals, working animals",0.19666693,True,False,False,True,True
+1,rec04,birds,6.0,Bird,"Bird vocalization, bird call, bird song","Livestock, farm animals, working animals",0.45011926,True,False,False,False,False
+2,rec04,birds,12.0,Animal,"Bird vocalization, bird call, bird song","Livestock, farm animals, working animals",0.21752867,False,False,False,True,True
+3,rec04,birds,18.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.43434355,True,False,False,False,False
+4,rec04,birds,24.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.24604347,True,True,False,False,False
+5,rec04,birds,30.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.22561851,True,True,False,False,False
+6,rec04,birds,36.0,"Bird vocalization, bird call, bird song",Chirp tone,"Bird vocalization, bird call, bird song",0.281423,True,False,False,False,False
+7,rec04,birds,42.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.4304548,True,True,False,False,False
+8,rec04,birds,48.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.27113447,True,True,False,False,False
+9,rec04,birds,54.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.23663583,True,True,False,False,False
+10,rec04,birds,60.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.5050736,True,True,False,False,False
+11,rec04,birds,66.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.45407298,True,True,False,False,False
+12,rec04,birds,72.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.5374425,True,True,False,False,False
+13,rec04,birds,78.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.41307572,True,True,False,False,False
+14,rec04,birds,84.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.336755,True,True,False,False,False
+15,rec04,birds,90.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.17944148,True,True,False,False,False
+16,rec04,birds,96.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.21029975,True,True,False,False,False
+17,rec04,birds,102.0,Bird,"Bird vocalization, bird call, bird song","Livestock, farm animals, working animals",0.23697262,True,False,False,True,True
+18,rec04,birds,108.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.4831131,True,False,False,False,False
+19,rec04,birds,114.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.41754395,True,False,False,False,False
+20,rec04,birds,120.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.38704523,True,True,False,False,False
+21,rec04,birds,126.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.52377975,True,True,False,False,False
+22,rec04,birds,132.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.45391062,True,False,False,False,False
+23,rec04,birds,138.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.4822355,True,False,False,False,False
+24,rec04,birds,144.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.59451807,True,True,False,False,False
+25,rec04,birds,150.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.4450613,True,True,False,False,False
+26,rec04,birds,156.0,"Bird vocalization, bird call, bird song",Bird,"Bird vocalization, bird call, bird song",0.6417872,True,True,False,False,False
+27,rec04,birds,162.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.60251004,True,False,False,False,False
+28,rec04,birds,168.0,Frog,Bird,"Bird vocalization, bird call, bird song",0.4300422,True,True,False,False,False
+29,rec04,birds,174.0,"Bird vocalization, bird call, bird song",Bird,"Bird vocalization, bird call, bird song",0.36691618,True,True,False,False,False
+30,rec04,birds,180.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.52078706,True,False,False,False,False
+31,rec04,birds,186.0,"Bird vocalization, bird call, bird song",Bird,"Bird vocalization, bird call, bird song",0.50488204,True,True,False,False,False
+32,rec04,birds,192.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.5089872,True,True,False,False,False
+33,rec04,birds,198.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.3822347,True,False,False,False,False
+34,rec04,birds,204.0,"Bird vocalization, bird call, bird song",Bird,"Bird vocalization, bird call, bird song",0.42822704,True,True,False,False,False
+35,rec04,birds,210.0,"Bird vocalization, bird call, bird song",Bird,"Bird vocalization, bird call, bird song",0.44445273,True,True,False,False,False
+36,rec04,birds,216.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.4953595,True,False,False,False,False
+37,rec04,birds,222.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.52188843,True,False,False,False,False
+38,rec04,birds,228.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.44052044,True,False,False,False,False
+39,rec04,birds,234.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.57425076,True,False,False,False,False
+40,rec04,birds,240.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.31392932,True,False,False,False,False
+41,rec04,birds,246.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.6047064,True,False,False,False,False
+42,rec04,birds,252.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.48710546,True,True,False,False,False
+43,rec04,birds,258.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.49728528,True,True,False,False,False
+44,rec04,birds,264.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.59080255,True,False,False,False,False
+45,rec04,birds,270.0,"Bird vocalization, bird call, bird song",Bird,"Bird vocalization, bird call, bird song",0.34396985,True,True,False,False,False
+46,rec04,birds,276.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.45028222,True,True,False,False,False
+47,rec04,birds,282.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.45517236,True,True,False,False,False
+48,rec04,birds,288.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.467774,True,True,False,False,False
+49,rec04,birds,294.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.4915583,True,False,False,False,False
+50,rec04,birds,300.0,"Bird vocalization, bird call, bird song",Bird,"Bird vocalization, bird call, bird song",0.39571714,True,True,False,False,False
+51,rec04,birds,306.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.5159474,True,False,False,False,False
+52,rec04,birds,312.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.62591106,True,False,False,False,False
+53,rec04,birds,318.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.35981843,True,False,False,False,False
+54,rec04,birds,324.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.52051026,True,False,False,False,False
+55,rec04,birds,330.0,Frog,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.528103,True,True,False,False,False
+56,rec17,river,0.0,Stream,Pour,Stream,0.14215691,True,False,False,True,True
+57,rec17,river,6.0,Stream,Stream,Stream,0.11772598,True,True,False,False,False
+58,rec17,river,12.0,Stream,Stream,Stream,0.18808588,True,True,False,False,False
+59,rec17,river,18.0,Stream,Stream,Stream,0.13567199,True,True,False,False,False
+60,rec17,river,24.0,Stream,Stream,Stream,0.16819948,True,True,False,False,False
+61,rec17,river,30.0,Bird,Stream,Stream,0.23906592,True,False,False,True,True
+62,rec17,river,36.0,Bird,Stream,Stream,0.34165925,True,False,False,False,False
+63,rec17,river,42.0,Speech,Stream,Stream,0.1672718,True,False,False,True,True
+64,rec17,river,48.0,Stream,Stream,Stream,0.20744115,True,True,False,False,False
+65,rec17,river,54.0,Stream,Stream,Stream,0.16107796,True,True,False,False,False
+66,rec17,river,60.0,Stream,Stream,Stream,0.08571591,True,True,True,False,True
+67,rec17,river,66.0,Stream,Stream,Stream,0.19895741,True,True,False,False,False
+68,rec17,river,72.0,Raindrop,Stream,Stream,0.40128222,True,True,False,False,False
+69,rec17,river,78.0,Pour,Stream,Stream,0.16441368,True,False,False,True,True
+70,rec17,river,84.0,Water,Stream,Stream,0.10457936,True,True,False,False,False
+71,rec17,river,90.0,Speech,Stream,Stream,0.33967167,True,False,False,False,False
+72,rec17,river,96.0,Speech,Stream,Stream,0.257817,True,False,False,False,False
+73,rec17,river,102.0,Bird,Stream,Stream,0.22786437,True,False,False,True,True
+74,rec17,river,108.0,Stream,Stream,Stream,0.14568692,True,True,False,False,False
+75,rec17,river,114.0,Stream,Stream,Stream,0.19808754,True,True,False,False,False
+76,rec17,river,120.0,Pour,Stream,Water,0.28580815,True,False,False,False,False
+77,rec17,river,126.0,Animal,Stream,Stream,0.15375985,True,False,False,True,True
+78,rec17,river,132.0,Stream,Stream,Stream,0.22135839,True,True,False,False,False
+79,rec17,river,138.0,Stream,Stream,Stream,0.18432003,True,True,False,False,False
+80,rec17,river,144.0,Pour,Stream,Stream,0.19523388,True,False,False,True,True
+81,rec17,river,150.0,Stream,Stream,Stream,0.19476955,True,True,False,False,False
+82,rec17,river,156.0,Stream,Stream,Stream,0.16172138,True,True,False,False,False
+83,rec17,river,162.0,Stream,Stream,Stream,0.19720736,True,True,False,False,False
+84,rec17,river,168.0,Stream,Stream,Stream,0.12550396,True,True,False,False,False
+85,rec17,river,174.0,Stream,Stream,Stream,0.18021092,True,True,False,False,False
+86,rec17,river,180.0,Stream,Stream,Stream,0.1667464,True,True,False,False,False
+87,rec17,river,186.0,Stream,Stream,Stream,0.17553747,True,True,False,False,False
+88,rec17,river,192.0,Stream,Stream,Stream,0.13623117,True,True,False,False,False
+89,rec17,river,198.0,Stream,Stream,Stream,0.1654777,True,True,False,False,False
+90,rec17,river,204.0,Stream,Stream,Stream,0.18908519,True,True,False,False,False
+91,rec17,river,210.0,Stream,Stream,Stream,0.18278709,True,True,False,False,False
+92,rec17,river,216.0,Stream,Stream,Stream,0.156744,True,True,False,False,False
+93,rec17,river,222.0,Stream,Stream,Stream,0.18598525,True,True,False,False,False
+94,rec17,river,228.0,Stream,Stream,Stream,0.15454718,True,True,False,False,False
+95,rec17,river,234.0,Stream,Stream,Stream,0.22755773,True,True,False,False,False
+96,rec17,river,240.0,Stream,Stream,Stream,0.2086522,True,True,False,False,False
+97,rec17,river,246.0,Pour,Stream,Stream,0.19945961,True,False,False,True,True
+98,rec17,river,252.0,Pour,Stream,Stream,0.1996244,True,False,False,True,True
+99,rec17,river,258.0,Raindrop,Stream,Stream,0.18802363,True,True,False,False,False
+100,rec17,river,264.0,Pour,Stream,Stream,0.1308581,True,False,False,True,True
+101,rec17,river,270.0,Stream,Stream,Stream,0.15811548,True,True,False,False,False
+102,rec17,river,276.0,Stream,Stream,Stream,0.2601917,True,True,False,False,False
+103,rec17,river,282.0,Stream,Stream,Stream,0.24392508,True,True,False,False,False
+104,rec17,river,288.0,Stream,Stream,Stream,0.21791151,True,True,False,False,False
+105,rec17,river,294.0,Stream,Stream,Stream,0.16256939,True,True,False,False,False
+106,rec18,sea,0.0,Liquid,"Waves, surf",Stream,0.21513674,True,False,False,True,True
+107,rec18,sea,6.0,"Boat, Water vehicle","Waves, surf","Rowboat, canoe, kayak",0.18230051,True,False,False,True,True
+108,rec18,sea,12.0,"Boat, Water vehicle","Waves, surf","Boat, Water vehicle",0.24332596,True,False,False,True,True
+109,rec18,sea,18.0,"Boat, Water vehicle","Waves, surf","Rowboat, canoe, kayak",0.20738064,True,False,False,True,True
+110,rec18,sea,24.0,"Boat, Water vehicle","Sailboat, sailing ship","Rowboat, canoe, kayak",0.29894257,True,True,False,False,False
+111,rec18,sea,30.0,Ocean,"Waves, surf","Waves, surf",0.26980346,True,True,False,False,False
+112,rec18,sea,36.0,Stream,"Sailboat, sailing ship",Stream,0.23250693,True,False,False,True,True
+113,rec18,sea,42.0,Music,"Sailboat, sailing ship",Water,0.21363941,False,False,False,True,True
+114,rec18,sea,48.0,"Boat, Water vehicle","Sailboat, sailing ship",Stream,0.40902528,True,False,False,False,False
+115,rec18,sea,54.0,Music,"Sailboat, sailing ship","Rowboat, canoe, kayak",0.3007973,True,False,False,False,False
+116,rec18,sea,60.0,Music,"Sailboat, sailing ship","Rowboat, canoe, kayak",0.2533691,True,False,False,False,False
+117,rec18,sea,66.0,"Boat, Water vehicle","Sailboat, sailing ship",Water,0.3706296,True,False,False,False,False
+118,rec18,sea,72.0,"Boat, Water vehicle","Sailboat, sailing ship",Water,0.20123322,True,False,False,True,True
+119,rec18,sea,78.0,Stream,"Waves, surf",Stream,0.29965106,True,True,False,False,False
+120,rec18,sea,84.0,"Boat, Water vehicle","Sailboat, sailing ship",Stream,0.24438441,True,False,False,True,True
+121,rec18,sea,90.0,Stream,"Sailboat, sailing ship","Rowboat, canoe, kayak",0.15714958,True,False,False,True,True
+122,rec18,sea,96.0,Stream,"Waves, surf",Water,0.12983826,True,True,False,False,False
+123,rec18,sea,102.0,Ocean,"Sailboat, sailing ship","Boat, Water vehicle",0.16429703,True,False,False,True,True
+124,rec18,sea,108.0,Ocean,"Sailboat, sailing ship","Rowboat, canoe, kayak",0.18806656,True,False,False,True,True
+125,rec18,sea,114.0,Ocean,"Sailboat, sailing ship","Boat, Water vehicle",0.1274756,True,False,False,True,True
+126,rec18,sea,120.0,Ocean,"Boat, Water vehicle","Boat, Water vehicle",0.2450576,True,False,False,True,True
+127,rec18,sea,126.0,Ocean,"Sailboat, sailing ship","Boat, Water vehicle",0.26086968,True,False,False,False,False
+128,rec18,sea,132.0,"Boat, Water vehicle","Sailboat, sailing ship",Water,0.18555684,True,False,False,True,True
+129,rec18,sea,138.0,"Boat, Water vehicle","Sailboat, sailing ship",Water,0.19153967,True,False,False,True,True
+130,rec18,sea,144.0,"Boat, Water vehicle","Sailboat, sailing ship",Stream,0.26408494,True,False,False,False,False
+131,rec18,sea,150.0,Speech,"Waves, surf","Waves, surf",0.41339198,True,False,False,False,False
+132,rec18,sea,156.0,"Waves, surf","Waves, surf","Boat, Water vehicle",0.41910073,True,False,False,False,False
+133,rec18,sea,162.0,Water,"Sailboat, sailing ship",Stream,0.12201613,True,False,False,True,True
+134,rec18,sea,168.0,Ocean,"Waves, surf","Waves, surf",0.39606935,True,True,False,False,False
+135,rec19,sea,0.0,Water,"Rowboat, canoe, kayak",Stream,0.19271725,True,False,False,True,True
+136,rec19,sea,6.0,Speech,"Waves, surf",Ocean,0.3181386,True,False,False,False,False
+137,rec19,sea,12.0,"Waves, surf","Waves, surf","Waves, surf",0.3237051,True,True,False,False,False
+138,rec19,sea,18.0,Ocean,"Rowboat, canoe, kayak","Waves, surf",0.5424232,True,False,False,False,False
+139,rec19,sea,24.0,Ocean,"Waves, surf","Waves, surf",0.2413002,True,True,False,False,False
+140,rec19,sea,30.0,Ocean,"Waves, surf",Ocean,0.33795896,True,True,False,False,False
+141,rec19,sea,36.0,Ocean,"Waves, surf","Waves, surf",0.2484832,True,True,False,False,False
+142,rec19,sea,42.0,"Boat, Water vehicle","Sailboat, sailing ship","Boat, Water vehicle",0.31039223,True,True,False,False,False
+143,rec19,sea,48.0,"Boat, Water vehicle","Rowboat, canoe, kayak","Rowboat, canoe, kayak",0.2859915,True,True,False,False,False
+144,rec19,sea,54.0,Vehicle,"Rowboat, canoe, kayak",Water,0.11038023,True,False,False,True,True
+145,rec19,sea,60.0,Ocean,"Rowboat, canoe, kayak","Waves, surf",0.3444204,True,False,False,False,False
+146,rec19,sea,66.0,Ocean,"Waves, surf",Water,0.16602986,True,True,False,False,False
+147,rec19,sea,72.0,Ocean,"Rowboat, canoe, kayak",Ocean,0.15550113,True,False,False,True,True
+148,rec19,sea,78.0,Ocean,"Rowboat, canoe, kayak","Waves, surf",0.35496,True,False,False,False,False
+149,rec19,sea,84.0,Water,"Rowboat, canoe, kayak",Ocean,0.16264066,True,False,False,True,True
+150,rec19,sea,90.0,Ocean,"Waves, surf","Waves, surf",0.5351274,True,True,False,False,False
+151,rec19,sea,96.0,Ocean,"Waves, surf",Water,0.25158653,True,True,False,False,False
+152,rec19,sea,102.0,"Waves, surf","Rowboat, canoe, kayak",Water,0.21933813,True,False,False,True,True
+153,rec19,sea,108.0,Ocean,"Waves, surf",Ocean,0.31017712,True,True,False,False,False
+154,rec19,sea,114.0,Stream,"Waves, surf",Water,0.22185539,True,True,False,False,False
+155,rec19,sea,120.0,Ocean,"Waves, surf","Waves, surf",0.57552737,True,True,False,False,False
+156,rec19,sea,126.0,Ocean,"Rowboat, canoe, kayak","Waves, surf",0.23192886,True,False,False,True,True
+157,rec19,sea,132.0,"Boat, Water vehicle","Rowboat, canoe, kayak",Water,0.24904643,True,False,False,True,True
+158,rec19,sea,138.0,Ocean,"Waves, surf",Water,0.32035512,True,True,False,False,False
+159,rec19,sea,144.0,"Waves, surf","Sailboat, sailing ship","Waves, surf",0.559106,True,False,False,False,False
+160,rec19,sea,150.0,Ocean,"Waves, surf","Waves, surf",0.26687133,True,True,False,False,False
+161,rec19,sea,156.0,"Waves, surf","Waves, surf","Waves, surf",0.45683992,True,True,False,False,False
+162,rec19,sea,162.0,Ocean,"Waves, surf","Waves, surf",0.5358774,True,True,False,False,False
+163,rec19,sea,168.0,"Waves, surf","Waves, surf","Waves, surf",0.3336106,True,True,False,False,False
+164,rec19,sea,174.0,Ocean,"Waves, surf","Waves, surf",0.5273894,True,True,False,False,False
+165,rec19,sea,180.0,"Waves, surf","Sailboat, sailing ship","Boat, Water vehicle",0.3159879,True,False,False,False,False
+166,rec13,industrial,0.0,Eruption,"Accelerating, revving, vroom",Single-lens reflex camera,0.055721086,False,False,True,False,True
+167,rec13,industrial,6.0,Speech,"Hubbub, speech noise, speech babble","Inside, public space",0.39853308,False,False,False,True,True
+168,rec13,industrial,12.0,Train,"Subway, metro, underground",Rail transport,0.26167098,True,True,False,False,False
+169,rec13,industrial,18.0,Sliding door,Heavy metal,"Railroad car, train wagon",0.095946215,False,False,True,False,True
+170,rec13,industrial,24.0,Speech,"Railroad car, train wagon","Railroad car, train wagon",0.3551324,True,False,False,False,False
+171,rec13,industrial,30.0,Slam,Heavy metal,"Railroad car, train wagon",0.2322037,False,False,False,True,True
+172,rec13,industrial,36.0,Slam,Bang,"Railroad car, train wagon",0.18739872,False,False,False,True,True
+173,rec13,industrial,42.0,Sliding door,"Subway, metro, underground","Railroad car, train wagon",0.36853266,True,False,False,False,False
+174,rec13,industrial,48.0,Eruption,Heavy metal,"Railroad car, train wagon",0.21903995,False,False,False,True,True
+175,rec13,industrial,54.0,Sliding door,"Subway, metro, underground","Railroad car, train wagon",0.11398331,True,False,False,True,True
+176,rec13,industrial,60.0,Sliding door,"Subway, metro, underground",Rail transport,0.2945061,True,False,False,False,False
+177,rec13,industrial,66.0,Speech,Heavy metal,Train wheels squealing,0.069108605,False,False,True,False,True
+178,rec13,industrial,72.0,Train,"Railroad car, train wagon","Railroad car, train wagon",0.17109117,True,True,False,False,False
+179,rec13,industrial,78.0,Train,"Railroad car, train wagon","Railroad car, train wagon",0.5283799,True,True,False,False,False
+180,rec13,industrial,84.0,Train,"Subway, metro, underground","Railroad car, train wagon",0.26955673,True,True,False,False,False
+181,rec13,industrial,90.0,Train,"Subway, metro, underground","Railroad car, train wagon",0.092187814,True,True,True,False,True
+182,rec13,industrial,96.0,Train,"Subway, metro, underground","Railroad car, train wagon",0.47856778,True,True,False,False,False
+183,rec13,industrial,102.0,Explosion,Heavy metal,"Railroad car, train wagon",0.13815661,False,False,False,True,True
+184,rec13,industrial,108.0,Vehicle,"Subway, metro, underground","Railroad car, train wagon",0.3314069,True,True,False,False,False
+185,rec13,industrial,114.0,Speech,"Subway, metro, underground","Railroad car, train wagon",0.18471627,True,False,False,True,True
+186,rec13,industrial,120.0,Sliding door,"Railroad car, train wagon","Railroad car, train wagon",0.2121549,True,False,False,True,True
+187,rec13,industrial,126.0,Sliding door,Heavy metal,"Railroad car, train wagon",0.19994867,False,False,False,True,True
+188,rec13,industrial,132.0,Sliding door,Hammer,"Railroad car, train wagon",0.13366452,False,False,False,True,True
+189,rec13,industrial,138.0,Sliding door,"Subway, metro, underground","Railroad car, train wagon",0.45018008,True,False,False,False,False
+190,rec13,industrial,144.0,Sliding door,Heavy metal,"Railroad car, train wagon",0.16797037,False,False,False,True,True
+191,rec13,industrial,150.0,Sliding door,Hammer,"Railroad car, train wagon",0.10205301,False,False,False,True,True
+192,rec13,industrial,156.0,"Chink, clink",Heavy metal,Rail transport,0.0805293,False,False,True,False,True
+193,rec13,industrial,162.0,Train,"Subway, metro, underground","Railroad car, train wagon",0.6522748,True,True,False,False,False
+194,rec13,industrial,168.0,Sliding door,"Railroad car, train wagon","Railroad car, train wagon",0.03896799,True,False,True,False,True
+195,rec15,industrial,0.0,"Waves, surf","Waves, surf",Ocean,0.16261275,True,True,False,False,False
+196,rec15,industrial,6.0,Speech,"Hubbub, speech noise, speech babble","Waves, surf",0.36846247,False,False,False,True,True
+197,rec15,industrial,12.0,"Waves, surf",Whir,Medium engine (mid frequency),0.109618895,False,False,False,True,True
+198,rec15,industrial,18.0,Eruption,Whir,Waterfall,0.064986356,False,False,True,False,True
+199,rec15,industrial,24.0,Speech,"Subway, metro, underground",Coin (dropping),0.19977748,False,False,False,True,True
+200,rec15,industrial,30.0,Speech,"Hubbub, speech noise, speech babble","Walk, footsteps",0.3702819,False,False,False,True,True
+201,rec15,industrial,36.0,"Waves, surf",Whir,Medium engine (mid frequency),0.07903447,False,False,True,False,True
+202,rec15,industrial,42.0,Speech,"Hubbub, speech noise, speech babble",Coin (dropping),0.33445987,False,False,False,True,True
+203,rec15,industrial,48.0,Eruption,"Hubbub, speech noise, speech babble",Motor vehicle (road),0.062088933,False,False,True,False,True
+204,rec15,industrial,54.0,Speech,"Hubbub, speech noise, speech babble",Waterfall,0.5065869,False,False,False,True,True
+205,rec15,industrial,60.0,Speech,"Hubbub, speech noise, speech babble","Waves, surf",0.53804994,False,False,False,True,True
+206,rec15,industrial,66.0,Speech,Whir,Waterfall,0.21259518,False,False,False,True,True
+207,rec15,industrial,72.0,Speech,"Hubbub, speech noise, speech babble",Waterfall,0.50922877,False,False,False,True,True
+208,rec15,industrial,78.0,Speech,Foghorn,"Inside, public space",0.47409347,False,False,False,True,True
+209,rec15,industrial,84.0,Sliding door,"Subway, metro, underground",Medium engine (mid frequency),0.21264325,False,False,False,True,True
+210,rec15,industrial,90.0,Speech,"Hubbub, speech noise, speech babble",Civil defense siren,0.51040787,False,False,False,True,True
+211,rec15,industrial,96.0,Vehicle,Whir,Light engine (high frequency),0.13441963,False,False,False,True,True
+212,rec15,industrial,102.0,Speech,"Hubbub, speech noise, speech babble","Walk, footsteps",0.35489357,False,False,False,True,True
+213,rec15,industrial,108.0,Rustling leaves,Whir,"Waves, surf",0.06597564,False,False,True,False,True
+214,rec15,industrial,114.0,Speech,Whir,Waterfall,0.062484,False,False,True,False,True
+215,rec15,industrial,120.0,Vehicle,Whir,Motor vehicle (road),0.06934351,True,False,True,False,True
+216,rec15,industrial,126.0,Speech,"Hubbub, speech noise, speech babble",Motor vehicle (road),0.35679716,False,False,False,True,True
+217,rec15,industrial,132.0,Speech,"Hubbub, speech noise, speech babble","Walk, footsteps",0.41159055,False,False,False,True,True
+218,rec15,industrial,138.0,Speech,"Hubbub, speech noise, speech babble","Inside, public space",0.44392157,False,False,False,True,True
+219,rec15,industrial,144.0,Speech,"Hubbub, speech noise, speech babble",Sigh,0.5295137,True,False,False,False,False
+220,rec15,industrial,150.0,Speech,"Hubbub, speech noise, speech babble",Civil defense siren,0.4397789,False,False,False,True,True
+221,rec15,industrial,156.0,Rustling leaves,Whir,Medium engine (mid frequency),0.079596914,False,False,True,False,True
+222,rec15,industrial,162.0,Speech,"Hubbub, speech noise, speech babble",Light engine (high frequency),0.40000612,False,False,False,True,True
+223,rec15,industrial,168.0,Speech,"Hubbub, speech noise, speech babble","Waves, surf",0.42923295,False,False,False,True,True
+224,rec15,industrial,174.0,Speech,"Hubbub, speech noise, speech babble","Walk, footsteps",0.45567954,False,False,False,True,True
+225,rec15,industrial,180.0,Speech,"Hubbub, speech noise, speech babble","Waves, surf",0.29683197,False,False,False,True,True
+226,rec15,industrial,186.0,Speech,"Hubbub, speech noise, speech babble","Waves, surf",0.4723992,False,False,False,True,True
+227,rec15,industrial,192.0,Speech,"Hubbub, speech noise, speech babble","Walk, footsteps",0.51051956,False,False,False,True,True
+228,rec15,industrial,198.0,Speech,"Hubbub, speech noise, speech babble","Inside, public space",0.637519,False,False,False,True,True
+229,rec15,industrial,204.0,Rustling leaves,Whir,Motor vehicle (road),0.060032286,False,False,True,False,True
+230,rec15,industrial,210.0,Rustling leaves,Whir,"Waves, surf",0.059316248,False,False,True,False,True
+231,rec15,industrial,216.0,Rustling leaves,Whir,Motor vehicle (road),0.055315197,False,False,True,False,True
+232,rec15,industrial,222.0,"Vehicle horn, car horn, honking",Organ,Medium engine (mid frequency),0.1292141,False,False,False,True,True
+233,rec15,industrial,228.0,Rustling leaves,Whir,Motor vehicle (road),0.04876647,False,False,True,False,True
+234,rec15,industrial,234.0,Speech,Whir,Sine wave,0.09463972,False,False,True,False,True
+235,rec15,industrial,240.0,Speech,Whir,"Waves, surf",0.26525486,False,False,False,True,True
+236,rec15,industrial,246.0,Speech,Whir,"Waves, surf",0.15293753,False,False,False,True,True
+237,rec15,industrial,252.0,Rustling leaves,Whir,"Waves, surf",0.06168457,False,False,True,False,True
+238,rec15,industrial,258.0,Speech,Whir,Sine wave,0.11700473,False,False,False,True,True
+239,rec15,industrial,264.0,Rustling leaves,Whir,Waterfall,0.06566098,False,False,True,False,True
+240,rec15,industrial,270.0,Slam,"Subway, metro, underground",Heavy engine (low frequency),0.13733116,False,False,False,True,True
+241,rec15,industrial,276.0,Rustling leaves,Whir,Medium engine (mid frequency),0.06683511,False,False,True,False,True
+242,rec15,industrial,282.0,Rustling leaves,Whir,Wind noise (microphone),0.06375973,False,False,True,False,True
+243,rec15,industrial,288.0,Rustling leaves,Whir,Medium engine (mid frequency),0.09364517,False,False,True,False,True
+244,rec15,industrial,294.0,Rustling leaves,Whir,Waterfall,0.05803365,False,False,True,False,True
+245,rec15,industrial,300.0,Rustling leaves,Whir,Medium engine (mid frequency),0.05816663,False,False,True,False,True
+246,rec15,industrial,306.0,Owl,Whir,"Waves, surf",0.21265869,False,False,False,True,True
+247,rec15,industrial,312.0,Rustling leaves,Mechanical fan,Waterfall,0.049774967,False,False,True,False,True
+248,rec15,industrial,318.0,Rustling leaves,Whir,Light engine (high frequency),0.058974385,False,False,True,False,True
+249,rec15,industrial,324.0,"Burst, pop",Engine knocking,Coin (dropping),0.14774124,False,False,False,True,True
+250,rec15,industrial,330.0,Speech,"Hubbub, speech noise, speech babble",Waterfall,0.3352393,False,False,False,True,True
+251,rec15,industrial,336.0,Speech,"Hubbub, speech noise, speech babble",Motor vehicle (road),0.37285015,False,False,False,True,True
+252,rec15,industrial,342.0,Rustling leaves,Whir,Waterfall,0.055793315,False,False,True,False,True
+253,rec15,industrial,348.0,Speech,"Hubbub, speech noise, speech babble",Waterfall,0.40123832,False,False,False,True,True
+254,rec15,industrial,354.0,Speech,Whir,"Waves, surf",0.29700014,False,False,False,True,True
+255,rec15,industrial,360.0,Speech,"Hubbub, speech noise, speech babble","Walk, footsteps",0.38875917,False,False,False,True,True
+256,rec15,industrial,366.0,Speech,"Hubbub, speech noise, speech babble","Walk, footsteps",0.4240473,False,False,False,True,True
+257,rec15,industrial,372.0,Speech,"Hubbub, speech noise, speech babble",Sonar,0.44005895,False,False,False,True,True
+258,rec15,industrial,378.0,Speech,Whir,Light engine (high frequency),0.3062225,False,False,False,True,True
+259,rec15,industrial,384.0,Speech,"Hubbub, speech noise, speech babble",Waterfall,0.1970758,False,False,False,True,True
+260,rec15,industrial,390.0,Speech,"Hubbub, speech noise, speech babble","Waves, surf",0.34451732,False,False,False,True,True
+261,rec15,industrial,396.0,Speech,Whir,Waterfall,0.27272654,False,False,False,True,True
+262,rec15,industrial,402.0,Speech,"Hubbub, speech noise, speech babble",Waterfall,0.22818328,False,False,False,True,True
+263,rec15,industrial,408.0,Speech,"Hubbub, speech noise, speech babble",Heavy engine (low frequency),0.42700207,False,False,False,True,True
+264,rec15,industrial,414.0,Speech,"Hubbub, speech noise, speech babble","Waves, surf",0.35513595,False,False,False,True,True
+265,rec15,industrial,420.0,Rustling leaves,Whir,"Waves, surf",0.06698756,False,False,True,False,True
+266,rec15,industrial,426.0,Speech,"Hubbub, speech noise, speech babble","Walk, footsteps",0.4479864,False,False,False,True,True
+267,rec15,industrial,432.0,Speech,"Hubbub, speech noise, speech babble",Waterfall,0.32167777,False,False,False,True,True
+268,rec15,industrial,438.0,Vehicle,Artillery fire,Light engine (high frequency),0.08192106,False,False,True,False,True
+269,rec15,industrial,444.0,Speech,"Hubbub, speech noise, speech babble",Waterfall,0.48869985,False,False,False,True,True
+270,rec15,industrial,450.0,Speech,Hammer,"Walk, footsteps",0.17739373,False,False,False,True,True
+271,rec15,industrial,456.0,Speech,"Hubbub, speech noise, speech babble",Civil defense siren,0.5022787,False,False,False,True,True
+272,rec15,industrial,462.0,Rustling leaves,"Hubbub, speech noise, speech babble",Light engine (high frequency),0.07882021,False,False,True,False,True
+273,rec15,industrial,468.0,Speech,Mechanical fan,Wind noise (microphone),0.099519104,False,False,True,False,True
+274,rec15,industrial,474.0,Rustling leaves,Whir,Single-lens reflex camera,0.08840109,False,False,True,False,True
+275,rec15,industrial,480.0,Rustling leaves,Mechanical fan,"Waves, surf",0.067346975,False,False,True,False,True
+276,rec15,industrial,486.0,Speech,"Hubbub, speech noise, speech babble","Waves, surf",0.44289988,False,False,False,True,True
+277,rec15,industrial,492.0,Speech,"Hubbub, speech noise, speech babble","Walk, footsteps",0.5673921,False,False,False,True,True
+278,rec15,industrial,498.0,Speech,Whale vocalization,"Walk, footsteps",0.36643034,False,False,False,True,True
+279,rec15,industrial,504.0,Speech,"Hubbub, speech noise, speech babble",Waterfall,0.5296054,False,False,False,True,True
+280,rec15,industrial,510.0,Speech,"Hubbub, speech noise, speech babble","Walk, footsteps",0.58394945,False,False,False,True,True
+281,rec15,industrial,516.0,Speech,Coin (dropping),"Inside, public space",0.5534735,False,False,False,True,True
+282,rec15,industrial,522.0,Speech,"Hubbub, speech noise, speech babble","Walk, footsteps",0.20369665,False,False,False,True,True
+283,rec15,industrial,528.0,Speech,"Hubbub, speech noise, speech babble","Walk, footsteps",0.53179526,False,False,False,True,True
+284,rec15,industrial,534.0,Speech,"Hubbub, speech noise, speech babble","Walk, footsteps",0.48868975,False,False,False,True,True
+285,rec15,industrial,540.0,Speech,Whir,"Waves, surf",0.2890471,False,False,False,True,True
+286,rec15,industrial,546.0,Speech,"Hubbub, speech noise, speech babble","Walk, footsteps",0.64156044,False,False,False,True,True
+287,rec15,industrial,552.0,Speech,"Hubbub, speech noise, speech babble","Walk, footsteps",0.35903737,False,False,False,True,True
+288,rec15,industrial,558.0,Speech,Whale vocalization,Field recording,0.14764947,False,False,False,True,True
+289,rec15,industrial,564.0,Speech,Foghorn,Rail transport,0.35110843,False,False,False,True,True
+290,rec14,industrial,0.0,Train,"Subway, metro, underground",Aircraft,0.3688681,True,True,False,False,False
+291,rec14,industrial,6.0,Train,"Subway, metro, underground",Rail transport,0.5494153,True,True,False,False,False
+292,rec14,industrial,12.0,Vehicle,"Fixed-wing aircraft, airplane",Bus,0.42113954,True,True,False,False,False
+293,rec14,industrial,18.0,Vehicle,"Railroad car, train wagon","Fixed-wing aircraft, airplane",0.5395835,True,True,False,False,False
+294,rec14,industrial,24.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.51006305,True,True,False,False,False
+295,rec14,industrial,30.0,Vehicle,"Railroad car, train wagon",Car passing by,0.37079123,True,True,False,False,False
+296,rec14,industrial,36.0,Vehicle,"Fixed-wing aircraft, airplane",Car passing by,0.377885,True,True,False,False,False
+297,rec14,industrial,42.0,Vehicle,"Railroad car, train wagon","Fixed-wing aircraft, airplane",0.41497818,True,True,False,False,False
+298,rec14,industrial,48.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.37051442,True,True,False,False,False
+299,rec14,industrial,54.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.4530325,True,True,False,False,False
+300,rec14,industrial,60.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.36766624,True,True,False,False,False
+301,rec14,industrial,66.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.45612353,True,True,False,False,False
+302,rec14,industrial,72.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.37338758,True,True,False,False,False
+303,rec14,industrial,78.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.42578158,True,True,False,False,False
+304,rec14,industrial,84.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.30907002,True,True,False,False,False
+305,rec14,industrial,90.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.35399678,True,True,False,False,False
+306,rec14,industrial,96.0,Vehicle,"Fixed-wing aircraft, airplane",Car passing by,0.44150043,True,True,False,False,False
+307,rec14,industrial,102.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.4255752,True,True,False,False,False
+308,rec14,industrial,108.0,Vehicle,"Fixed-wing aircraft, airplane",Car passing by,0.4364831,True,True,False,False,False
+309,rec14,industrial,114.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.3491124,True,True,False,False,False
+310,rec14,industrial,120.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.4233597,True,True,False,False,False
+311,rec14,industrial,126.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.34256232,True,True,False,False,False
+312,rec14,industrial,132.0,Vehicle,"Railroad car, train wagon","Fixed-wing aircraft, airplane",0.383317,True,True,False,False,False
+313,rec14,industrial,138.0,Vehicle,Thunderstorm,Car passing by,0.33784693,True,False,False,False,False
+314,rec01,ambience,0.0,"Beep, bleep",Sidetone,Emergency vehicle,0.18251874,False,False,False,True,True
+315,rec01,ambience,6.0,Speech,Sidetone,"Fixed-wing aircraft, airplane",0.38803568,False,False,False,True,True
+316,rec01,ambience,12.0,Speech,Whale vocalization,Rail transport,0.23967277,False,False,False,True,True
+317,rec01,ambience,18.0,Vehicle,"Fixed-wing aircraft, airplane",Rail transport,0.12152688,True,True,False,False,False
+318,rec01,ambience,24.0,Vehicle,"Fixed-wing aircraft, airplane",Single-lens reflex camera,0.22872698,True,False,False,True,True
+319,rec01,ambience,30.0,Vehicle,"Fixed-wing aircraft, airplane",Carnatic music,0.16134787,True,False,False,True,True
+320,rec01,ambience,36.0,Vehicle,Sidetone,Rail transport,0.16449673,True,False,False,True,True
+321,rec01,ambience,42.0,Vehicle,"Fixed-wing aircraft, airplane",Rail transport,0.19276512,True,True,False,False,False
+322,rec01,ambience,48.0,Vehicle,"Fixed-wing aircraft, airplane",Rail transport,0.15621637,True,True,False,False,False
+323,rec01,ambience,54.0,Vehicle,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.12393515,True,False,False,True,True
+324,rec01,ambience,60.0,Vehicle,"Fixed-wing aircraft, airplane",Rail transport,0.13899656,True,True,False,False,False
+325,rec01,ambience,66.0,Vehicle,"Fixed-wing aircraft, airplane",Rail transport,0.12506865,True,True,False,False,False
+326,rec01,ambience,72.0,Door,Whir,Rail transport,0.41122788,False,False,False,True,True
+327,rec01,ambience,78.0,Vehicle,Hoot,Rail transport,0.13503347,True,False,False,True,True
+328,rec01,ambience,84.0,Vehicle,"Fixed-wing aircraft, airplane",Train wheels squealing,0.1537105,True,True,False,False,False
+329,rec01,ambience,90.0,Vehicle,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.09719184,True,False,True,False,True
+330,rec01,ambience,96.0,Animal,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.2194496,False,False,False,True,True
+331,rec01,ambience,102.0,Vehicle,"Fixed-wing aircraft, airplane",Train wheels squealing,0.19788644,True,True,False,False,False
+332,rec01,ambience,108.0,Vehicle,Sidetone,"Rowboat, canoe, kayak",0.13735668,True,False,False,True,True
+333,rec01,ambience,114.0,Vehicle,"Fixed-wing aircraft, airplane",Rail transport,0.28295645,True,True,False,False,False
+334,rec01,ambience,120.0,Vehicle,"Fixed-wing aircraft, airplane",Rail transport,0.12000649,True,True,False,False,False
+335,rec01,ambience,126.0,Wind chime,"Fixed-wing aircraft, airplane",Wind chime,0.3031111,True,False,False,False,False
+336,rec01,ambience,132.0,Vehicle,"Fixed-wing aircraft, airplane",Train wheels squealing,0.074575484,True,True,True,False,True
+337,rec01,ambience,138.0,Vehicle,"Fixed-wing aircraft, airplane",Rustling leaves,0.13853925,True,False,False,True,True
+338,rec01,ambience,144.0,Reversing beeps,Chirp tone,Rail transport,0.6126046,True,False,False,False,False
+339,rec01,ambience,150.0,Reversing beeps,Car alarm,Truck,0.41791221,True,False,False,False,False
+340,rec01,ambience,156.0,Vehicle,Microwave oven,Truck,0.22736357,True,False,False,True,True
+341,rec01,ambience,162.0,Vehicle,Lawn mower,Truck,0.30954018,True,False,False,False,False
+342,rec01,ambience,168.0,Vehicle,Microwave oven,Truck,0.2216209,True,False,False,True,True
+343,rec01,ambience,174.0,Vehicle,Reversing beeps,Police car (siren),0.1740115,True,False,False,True,True
+344,rec01,ambience,180.0,Vehicle,"Fixed-wing aircraft, airplane",Doorbell,0.10431508,True,False,False,True,True
+345,rec01,ambience,186.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.19764714,True,True,False,False,False
+346,rec01,ambience,192.0,"Beep, bleep",Reversing beeps,Truck,0.25170565,True,False,False,False,False
+347,rec01,ambience,198.0,"Beep, bleep",Car alarm,Motor vehicle (road),0.58018327,False,False,False,True,True
+348,rec01,ambience,204.0,"Beep, bleep",Car alarm,Truck,0.50366443,False,False,False,True,True
+349,rec01,ambience,210.0,"Beep, bleep",Reversing beeps,Vehicle,0.56688404,True,False,False,False,False
+350,rec01,ambience,216.0,Vehicle,Reversing beeps,Rail transport,0.18964373,True,True,False,False,False
+351,rec01,ambience,222.0,"Beep, bleep",Reversing beeps,Rail transport,0.21725403,True,False,False,True,True
+352,rec01,ambience,228.0,Vehicle,Reversing beeps,Truck,0.21581508,True,True,False,False,False
+353,rec22,voice,0.0,Speech,Bicycle,"Walk, footsteps",0.53604466,False,False,False,True,True
+354,rec22,voice,6.0,Speech,"Female speech, woman speaking","Walk, footsteps",0.6295563,True,False,False,False,False
+355,rec22,voice,12.0,Speech,"Child speech, kid speaking","Inside, public space",0.60217565,True,False,False,False,False
+356,rec22,voice,18.0,Speech,"Livestock, farm animals, working animals","Walk, footsteps",0.63104033,False,False,False,True,True
+357,rec22,voice,24.0,Speech,"Livestock, farm animals, working animals",Skateboard,0.65274197,False,False,False,True,True
+358,rec22,voice,30.0,Speech,Ska,"Inside, public space",0.6696555,False,False,False,True,True
+359,rec22,voice,36.0,Speech,"Subway, metro, underground",Rail transport,0.57050186,True,False,False,False,False
+360,rec22,voice,42.0,Speech,Ska,Rail transport,0.5104893,False,False,False,True,True
+361,rec22,voice,48.0,Speech,"Subway, metro, underground","Inside, public space",0.5739197,False,False,False,True,True
+362,rec22,voice,54.0,Speech,Speech,"Inside, public space",0.61907524,True,False,False,False,False
+363,rec22,voice,60.0,Speech,Ska,Civil defense siren,0.6042081,False,False,False,True,True
+364,rec22,voice,66.0,Speech,Ska,Ambulance (siren),0.45978227,False,False,False,True,True
+365,rec22,voice,72.0,Speech,Ska,"Race car, auto racing",0.46477965,False,False,False,True,True
+366,rec22,voice,78.0,Speech,Ska,"Race car, auto racing",0.5698162,False,False,False,True,True
+367,rec22,voice,84.0,Speech,"Male speech, man speaking","Race car, auto racing",0.612811,True,False,False,False,False
+368,rec22,voice,90.0,Speech,Ska,"Race car, auto racing",0.55373573,False,False,False,True,True
+369,rec22,voice,96.0,Speech,Ska,"Race car, auto racing",0.53079194,False,False,False,True,True
+370,rec22,voice,102.0,Speech,Ska,Car passing by,0.56274796,False,False,False,True,True
+371,rec22,voice,108.0,Speech,Ska,"Race car, auto racing",0.5118258,False,False,False,True,True
+372,rec22,voice,114.0,Speech,"Male speech, man speaking","Race car, auto racing",0.48273256,True,False,False,False,False
+373,rec22,voice,120.0,Speech,"Male speech, man speaking","Race car, auto racing",0.5862868,True,False,False,False,False
+374,rec22,voice,126.0,Speech,Ska,"Race car, auto racing",0.49514255,False,False,False,True,True
+375,rec22,voice,132.0,Speech,Sidetone,Artillery fire,0.6044953,False,False,False,True,True
+376,rec22,voice,138.0,Speech,Ska,"Race car, auto racing",0.6190309,False,False,False,True,True
+377,rec22,voice,144.0,Speech,Ska,"Race car, auto racing",0.55817544,False,False,False,True,True
+378,rec22,voice,150.0,Speech,Ska,Car passing by,0.55713606,False,False,False,True,True
+379,rec22,voice,156.0,Speech,Ska,"Race car, auto racing",0.60224885,False,False,False,True,True
+380,rec22,voice,162.0,Speech,Ska,"Fire engine, fire truck (siren)",0.5879588,False,False,False,True,True
+381,rec22,voice,168.0,Speech,Ska,"Race car, auto racing",0.59644264,False,False,False,True,True
+382,rec22,voice,174.0,Speech,Ska,Car passing by,0.5895831,False,False,False,True,True
+383,rec22,voice,180.0,Speech,"Male speech, man speaking","Race car, auto racing",0.49907088,True,False,False,False,False
+384,rec16,rain,0.0,Sliding door,Bathtub (filling or washing),Bicycle,0.44212747,True,False,False,False,False
+385,rec16,rain,6.0,Sliding door,Lawn mower,Bicycle bell,0.21884593,False,False,False,True,True
+386,rec16,rain,12.0,Sliding door,Microwave oven,Air conditioning,0.26832953,True,False,False,False,False
+387,rec16,rain,18.0,Sliding door,Clickety-clack,Drawer open or close,0.24103135,True,False,False,True,True
+388,rec16,rain,24.0,Tick,Clickety-clack,Air brake,0.11233358,True,False,False,True,True
+389,rec16,rain,30.0,Sliding door,Whir,Single-lens reflex camera,0.36477384,False,False,False,True,True
+390,rec16,rain,36.0,Sliding door,Whir,"Fly, housefly",0.27528548,False,False,False,True,True
+391,rec16,rain,42.0,Sliding door,Clickety-clack,Air conditioning,0.23244348,False,False,False,True,True
+392,rec16,rain,48.0,Sliding door,Microwave oven,Mechanical fan,0.3194181,True,False,False,False,False
+393,rec16,rain,54.0,Sliding door,Clickety-clack,Air conditioning,0.30335346,False,False,False,True,True
+394,rec16,rain,60.0,Sliding door,Clickety-clack,Sigh,0.58734655,False,False,False,True,True
+395,rec16,rain,66.0,Sliding door,Clickety-clack,Sigh,0.22373714,False,False,False,True,True
+396,rec16,rain,72.0,Sliding door,Whir,"Burping, eructation",0.20051529,False,False,False,True,True
+397,rec16,rain,78.0,Sliding door,Whir,"Power windows, electric windows",0.2958855,False,False,False,True,True
+398,rec16,rain,84.0,Sliding door,Clickety-clack,"Accelerating, revving, vroom",0.32151923,False,False,False,True,True
+399,rec16,rain,90.0,Sliding door,Clickety-clack,Air conditioning,0.16775358,False,False,False,True,True
+400,rec16,rain,96.0,Sliding door,Clickety-clack,"Power windows, electric windows",0.22502133,False,False,False,True,True
+401,rec16,rain,102.0,Sliding door,Clickety-clack,Sigh,0.2825403,False,False,False,True,True
+402,rec20,transport,0.0,Door,Slam,"Subway, metro, underground",0.6854571,True,False,False,False,False
+403,rec20,transport,6.0,Speech,Door,Bus,0.48023474,False,False,False,True,True
+404,rec20,transport,12.0,Speech,Vibration,Car passing by,0.44725108,False,False,False,True,True
+405,rec20,transport,18.0,Train,Rail transport,Car passing by,0.5110282,True,True,False,False,False
+406,rec20,transport,24.0,Train,Rail transport,Car passing by,0.5127241,True,True,False,False,False
+407,rec20,transport,30.0,Vehicle,Rail transport,Car passing by,0.50454676,True,True,False,False,False
+408,rec20,transport,36.0,Vehicle,Rail transport,Car passing by,0.5120718,True,True,False,False,False
+409,rec20,transport,42.0,Train,"Railroad car, train wagon",Car passing by,0.7029572,True,True,False,False,False
+410,rec20,transport,48.0,Vehicle,Rail transport,Car passing by,0.47492763,True,True,False,False,False
+411,rec20,transport,54.0,Vehicle,Gears,Car passing by,0.49583125,True,False,False,False,False
+412,rec20,transport,60.0,Vehicle,"Accelerating, revving, vroom",Car passing by,0.4773268,True,False,False,False,False
+413,rec20,transport,66.0,Door,Slam,Car passing by,0.7308214,True,False,False,False,False
+414,rec20,transport,72.0,Speech,Creak,Car passing by,0.37539583,False,False,False,True,True
+415,rec20,transport,78.0,Speech,Creak,"Inside, public space",0.51230913,False,False,False,True,True
+416,rec20,transport,84.0,Vehicle,Vibration,Car passing by,0.54899275,True,False,False,False,False
+417,rec20,transport,90.0,Vehicle,Rail transport,Car passing by,0.5570913,True,True,False,False,False
+418,rec20,transport,96.0,Vehicle,Vibration,Car passing by,0.5578331,True,False,False,False,False
+419,rec20,transport,102.0,Vehicle,Rail transport,Car passing by,0.4986677,True,True,False,False,False
+420,rec20,transport,108.0,Vehicle,Vibration,Car passing by,0.38334036,True,False,False,False,False
+421,rec20,transport,114.0,Vehicle,Gears,Car passing by,0.45150942,True,False,False,False,False
+422,rec20,transport,120.0,Vehicle,Vibration,Car passing by,0.58204556,True,False,False,False,False
+423,rec20,transport,126.0,Vehicle,"Subway, metro, underground",Car passing by,0.5403999,True,True,False,False,False
+424,rec20,transport,132.0,Vehicle,Rail transport,Car passing by,0.51847106,True,True,False,False,False
+425,rec20,transport,138.0,Vehicle,Rail transport,Car passing by,0.41483852,True,True,False,False,False
+426,rec20,transport,144.0,Speech,Creak,Bus,0.5582338,False,False,False,True,True
+427,rec20,transport,150.0,Door,Slam,"Power windows, electric windows",0.81723696,True,False,False,False,False
+428,rec20,transport,156.0,Speech,"Subway, metro, underground",Bus,0.64351994,True,False,False,False,False
+429,rec20,transport,162.0,Vehicle,"Subway, metro, underground",Bus,0.43202364,True,True,False,False,False
+430,rec20,transport,168.0,Vehicle,Rail transport,Car passing by,0.5142777,True,True,False,False,False
+431,rec20,transport,174.0,Vehicle,"Subway, metro, underground",Car passing by,0.5316327,True,True,False,False,False
+432,rec20,transport,180.0,Speech,Rail transport,"Inside, public space",0.42392737,False,False,False,True,True
+433,rec20,transport,186.0,Speech,"Subway, metro, underground",Bus,0.5587008,True,False,False,False,False
+434,rec20,transport,192.0,Sliding door,"Railroad car, train wagon","Railroad car, train wagon",0.30256447,True,False,False,False,False
+435,rec20,transport,198.0,Speech,Creak,Bus,0.3645835,False,False,False,True,True
+436,rec20,transport,204.0,Explosion,Rail transport,"Railroad car, train wagon",0.48831296,True,False,False,False,False
+437,rec20,transport,210.0,Sliding door,"Railroad car, train wagon",Car passing by,0.28593186,True,False,False,False,False
+438,rec20,transport,216.0,Printer,"Railroad car, train wagon",Rail transport,0.18593127,True,False,False,True,True
+439,rec20,transport,222.0,Vehicle,"Subway, metro, underground",Rail transport,0.37159213,True,True,False,False,False
+440,rec20,transport,228.0,Sliding door,"Subway, metro, underground",Bus,0.3633113,True,False,False,False,False
+441,rec20,transport,234.0,Sliding door,Door,"Subway, metro, underground",0.7086523,True,False,False,False,False
+442,rec20,transport,240.0,Speech,"Subway, metro, underground","Subway, metro, underground",0.5320255,True,False,False,False,False
+443,rec20,transport,246.0,Speech,Vibration,Rail transport,0.5632883,False,False,False,True,True
+444,rec20,transport,252.0,Vehicle,Gears,Bus,0.37652203,True,False,False,False,False
+445,rec20,transport,258.0,Vehicle,Gears,Bus,0.5336597,True,False,False,False,False
+446,rec20,transport,264.0,Vehicle,Rail transport,Car passing by,0.35723963,True,True,False,False,False
+447,rec20,transport,270.0,Sliding door,Vibration,Bus,0.34567425,False,False,False,True,True
+448,rec20,transport,276.0,Sliding door,"Railroad car, train wagon",Rail transport,0.42820913,True,False,False,False,False
+449,rec20,transport,282.0,Explosion,"Railroad car, train wagon","Railroad car, train wagon",0.15386352,True,False,False,True,True
+450,rec20,transport,288.0,Vehicle,"Subway, metro, underground","Railroad car, train wagon",0.44955888,True,True,False,False,False
+451,rec20,transport,294.0,Sliding door,"Subway, metro, underground",Rail transport,0.28550237,True,False,False,False,False
+452,rec20,transport,300.0,Speech,"Subway, metro, underground",Rail transport,0.5053079,True,False,False,False,False
+453,rec20,transport,306.0,Sliding door,"Railroad car, train wagon","Railroad car, train wagon",0.28439298,True,False,False,False,False
+454,rec20,transport,312.0,Vehicle,Vibration,Bus,0.3307236,True,False,False,False,False
+455,rec20,transport,318.0,Vehicle,"Railroad car, train wagon",Car passing by,0.38387987,True,True,False,False,False
+456,rec20,transport,324.0,Vehicle,Gears,Car passing by,0.4140194,True,False,False,False,False
+457,rec20,transport,330.0,Vehicle,"Railroad car, train wagon",Car passing by,0.52210224,True,True,False,False,False
+458,rec20,transport,336.0,Vehicle,"Subway, metro, underground",Rail transport,0.45736688,True,True,False,False,False
+459,rec20,transport,342.0,Vehicle,"Railroad car, train wagon",Rail transport,0.4785271,True,True,False,False,False
+460,rec20,transport,348.0,Speech,Rail transport,Bus,0.4290071,True,False,False,False,False
+461,rec20,transport,354.0,Vehicle,"Subway, metro, underground",Bus,0.5178182,True,True,False,False,False
+462,rec20,transport,360.0,Speech,"Railroad car, train wagon",Bus,0.4061874,True,False,False,False,False
+463,rec20,transport,366.0,Train,"Railroad car, train wagon","Railroad car, train wagon",0.4758569,True,True,False,False,False
+464,rec02,ambience,0.0,Bird,Bicycle,"Rowboat, canoe, kayak",0.1283071,True,False,False,True,True
+465,rec02,ambience,6.0,Animal,Bluegrass,"Bird vocalization, bird call, bird song",0.19195989,False,False,False,True,True
+466,rec02,ambience,12.0,Animal,Bird,"Bird vocalization, bird call, bird song",0.16139461,True,False,False,True,True
+467,rec02,ambience,18.0,Mouse,Rustle,"Bird vocalization, bird call, bird song",0.24668334,True,False,False,True,True
+468,rec02,ambience,24.0,Bird,Bluegrass,"Bird vocalization, bird call, bird song",0.16382076,True,False,False,True,True
+469,rec02,ambience,30.0,Rustling leaves,Rustle,"Rowboat, canoe, kayak",0.10021794,False,False,False,True,True
+470,rec02,ambience,36.0,Animal,Rustle,"Rowboat, canoe, kayak",0.17809872,False,False,False,True,True
+471,rec02,ambience,42.0,Raindrop,Rustle,"Rowboat, canoe, kayak",0.0945105,False,False,True,False,True
+472,rec02,ambience,48.0,Rustling leaves,Wind noise (microphone),"Bird vocalization, bird call, bird song",0.16162203,False,False,False,True,True
+473,rec21,transport,0.0,Train,"Subway, metro, underground",Train,0.67373455,True,True,False,False,False
+474,rec21,transport,6.0,Train,"Railroad car, train wagon","Railroad car, train wagon",0.7097829,True,True,False,False,False
+475,rec21,transport,12.0,Train,"Railroad car, train wagon","Railroad car, train wagon",0.6454022,True,True,False,False,False
+476,rec21,transport,18.0,Train,"Railroad car, train wagon","Railroad car, train wagon",0.5150344,True,True,False,False,False
+477,rec21,transport,24.0,Vehicle,"Railroad car, train wagon","Railroad car, train wagon",0.49304873,True,True,False,False,False
+478,rec21,transport,30.0,Train,"Railroad car, train wagon","Railroad car, train wagon",0.48330757,True,True,False,False,False
+479,rec21,transport,36.0,Vehicle,"Railroad car, train wagon","Railroad car, train wagon",0.40767434,True,True,False,False,False
+480,rec21,transport,42.0,Train,"Railroad car, train wagon","Railroad car, train wagon",0.64872074,True,True,False,False,False
+481,rec21,transport,48.0,Train,"Railroad car, train wagon","Railroad car, train wagon",0.6383703,True,True,False,False,False
+482,rec21,transport,54.0,Train,"Railroad car, train wagon","Subway, metro, underground",0.58238673,True,True,False,False,False
+483,rec21,transport,60.0,Train,"Subway, metro, underground","Railroad car, train wagon",0.6263708,True,True,False,False,False
+484,rec21,transport,66.0,Train,"Railroad car, train wagon","Subway, metro, underground",0.5729483,True,True,False,False,False
+485,rec21,transport,72.0,Train,"Railroad car, train wagon","Railroad car, train wagon",0.38327855,True,True,False,False,False
+486,rec21,transport,78.0,Train,"Railroad car, train wagon","Railroad car, train wagon",0.46993554,True,True,False,False,False
+487,rec21,transport,84.0,Train,"Railroad car, train wagon","Railroad car, train wagon",0.5633985,True,True,False,False,False
+488,rec21,transport,90.0,Train,"Railroad car, train wagon","Railroad car, train wagon",0.54094476,True,True,False,False,False
+489,rec21,transport,96.0,Train,"Railroad car, train wagon","Railroad car, train wagon",0.41752574,True,True,False,False,False
+490,rec21,transport,102.0,Train,"Railroad car, train wagon",Rail transport,0.54273516,True,True,False,False,False
+491,rec21,transport,108.0,Train,"Subway, metro, underground","Railroad car, train wagon",0.7451394,True,True,False,False,False
+492,rec21,transport,114.0,Door,"Subway, metro, underground",Rail transport,0.18778494,True,False,False,True,True
+493,rec21,transport,120.0,Train,"Subway, metro, underground",Rail transport,0.43893588,True,True,False,False,False
+494,rec21,transport,126.0,Train,"Subway, metro, underground",Rail transport,0.46942917,True,True,False,False,False
+495,rec21,transport,132.0,Train,"Subway, metro, underground",Train,0.40237245,True,True,False,False,False
+496,rec21,transport,138.0,Train,"Subway, metro, underground",Train,0.423734,True,True,False,False,False
+497,rec21,transport,144.0,Train,"Railroad car, train wagon",Train,0.6803682,True,True,False,False,False
+498,rec21,transport,150.0,Train,"Subway, metro, underground",Train,0.63438815,True,True,False,False,False
+499,rec21,transport,156.0,Train,"Subway, metro, underground",Train,0.5253825,True,True,False,False,False
+500,rec21,transport,162.0,Train,"Subway, metro, underground",Train,0.56680655,True,True,False,False,False
+501,rec21,transport,168.0,Train,"Railroad car, train wagon",Train,0.500563,True,True,False,False,False
+502,rec21,transport,174.0,Train,"Subway, metro, underground",Train,0.5468542,True,True,False,False,False
+503,rec21,transport,180.0,Train,"Subway, metro, underground",Rail transport,0.5713686,True,True,False,False,False
+504,rec05,birds,0.0,Snake,Snake,"Bird vocalization, bird call, bird song",0.27450633,True,True,False,False,False
+505,rec05,birds,6.0,Insect,Snake,"Walk, footsteps",0.2054582,True,False,False,True,True
+506,rec05,birds,12.0,Insect,Maraca,"Walk, footsteps",0.43205506,False,False,False,True,True
+507,rec05,birds,18.0,Insect,Maraca,"Walk, footsteps",0.6669078,False,False,False,True,True
+508,rec05,birds,24.0,Insect,Maraca,"Walk, footsteps",0.4013427,False,False,False,True,True
+509,rec05,birds,30.0,Insect,Maraca,"Walk, footsteps",0.6308194,False,False,False,True,True
+510,rec05,birds,36.0,Insect,Maraca,"Walk, footsteps",0.51092225,False,False,False,True,True
+511,rec05,birds,42.0,Insect,Snake,"Walk, footsteps",0.43488762,True,False,False,False,False
+512,rec05,birds,48.0,Insect,Stream,"Walk, footsteps",0.29224452,False,False,False,True,True
+513,rec05,birds,54.0,Insect,Snake,"Walk, footsteps",0.30457997,True,False,False,False,False
+514,rec05,birds,60.0,Speech,Bicycle,Music of Asia,0.35632616,False,False,False,True,True
+515,rec05,birds,66.0,Insect,Maraca,Music of Asia,0.40229443,False,False,False,True,True
+516,rec05,birds,72.0,Insect,Maraca,Music of Asia,0.6493278,False,False,False,True,True
+517,rec05,birds,78.0,Insect,"Fly, housefly","Bird vocalization, bird call, bird song",0.8836712,True,True,False,False,False
+518,rec05,birds,84.0,Insect,Beatboxing,"Bird vocalization, bird call, bird song",0.6003333,True,False,False,False,False
+519,rec05,birds,90.0,Insect,Bluegrass,"Walk, footsteps",0.6753219,False,False,False,True,True
+520,rec05,birds,96.0,Insect,"Female speech, woman speaking","Female speech, woman speaking",0.681923,True,False,False,False,False
+521,rec05,birds,102.0,Insect,Maraca,"Walk, footsteps",0.60659623,False,False,False,True,True
+522,rec05,birds,108.0,Insect,"Female speech, woman speaking","Female speech, woman speaking",0.6848751,True,False,False,False,False
+523,rec05,birds,114.0,Insect,Bluegrass,"Walk, footsteps",0.6593839,False,False,False,True,True
+524,rec05,birds,120.0,Speech,Mosquito,"Walk, footsteps",0.42374757,False,False,False,True,True
+525,rec05,birds,126.0,Insect,Beatboxing,"Bird vocalization, bird call, bird song",0.82973224,True,False,False,False,False
+526,rec05,birds,132.0,Insect,Insect,Music of Asia,0.6479641,True,False,False,False,False
+527,rec05,birds,138.0,Insect,Bluegrass,Music of Asia,0.69647455,True,False,False,False,False
+528,rec05,birds,144.0,Insect,Maraca,Music of Asia,0.32221815,False,False,False,True,True
+529,rec05,birds,150.0,Insect,Maraca,Music of Asia,0.3600769,False,False,False,True,True
+530,rec05,birds,156.0,Insect,Bluegrass,"Walk, footsteps",0.68172824,False,False,False,True,True
+531,rec05,birds,162.0,Insect,Bluegrass,Singing bowl,0.712815,False,False,False,True,True
+532,rec05,birds,168.0,Insect,"Female speech, woman speaking",Wind chime,0.698331,False,False,False,True,True
+533,rec05,birds,174.0,Insect,"Fly, housefly","Rowboat, canoe, kayak",0.61578894,True,False,False,False,False
+534,rec05,birds,180.0,Insect,Bluegrass,"Walk, footsteps",0.74020207,False,False,False,True,True
+535,rec05,birds,186.0,Insect,Maraca,Music of Asia,0.47576123,False,False,False,True,True
+536,rec05,birds,192.0,Speech,Snake,Music of Asia,0.39369836,False,False,False,True,True
+537,rec05,birds,198.0,Snake,Maraca,"Walk, footsteps",0.43262744,False,False,False,True,True
+538,rec05,birds,204.0,Insect,Maraca,Insect,0.32688347,True,False,False,False,False
+539,rec05,birds,210.0,Insect,Maraca,"Bird vocalization, bird call, bird song",0.15743342,True,False,False,True,True
+540,rec05,birds,216.0,Insect,Maraca,"Bird vocalization, bird call, bird song",0.4516076,True,False,False,False,False
+541,rec05,birds,222.0,Cricket,Maraca,"Bird vocalization, bird call, bird song",0.13212334,True,False,False,True,True
+542,rec05,birds,228.0,Snake,Maraca,Insect,0.2480453,True,False,False,True,True
+543,rec05,birds,234.0,Speech,Maraca,Insect,0.45106557,False,False,False,True,True
+544,rec05,birds,240.0,Insect,Bluegrass,"Walk, footsteps",0.38963574,False,False,False,True,True
+545,rec05,birds,246.0,Insect,Insect,"Walk, footsteps",0.387881,True,False,False,False,False
+546,rec05,birds,252.0,Speech,Maraca,"Walk, footsteps",0.4964034,False,False,False,True,True
+547,rec05,birds,258.0,Speech,Mosquito,Music of Asia,0.42113984,False,False,False,True,True
+548,rec05,birds,264.0,Speech,"Fly, housefly","Walk, footsteps",0.47302562,False,False,False,True,True
+549,rec05,birds,270.0,Speech,Bluegrass,"Walk, footsteps",0.43218002,False,False,False,True,True
+550,rec05,birds,276.0,Speech,Bluegrass,"Walk, footsteps",0.45971859,False,False,False,True,True
+551,rec05,birds,282.0,Snake,Snake,"Walk, footsteps",0.17507221,True,False,False,True,True
+552,rec05,birds,288.0,Insect,Maraca,"Walk, footsteps",0.6126161,False,False,False,True,True
+553,rec05,birds,294.0,Insect,Maraca,"Walk, footsteps",0.6794728,False,False,False,True,True
+554,rec05,birds,300.0,Insect,Bluegrass,"Walk, footsteps",0.64287245,False,False,False,True,True
+555,rec05,birds,306.0,Insect,Bluegrass,"Walk, footsteps",0.4882032,False,False,False,True,True
+556,rec05,birds,312.0,Insect,Stream,"Rowboat, canoe, kayak",0.36415476,False,False,False,True,True
+557,rec05,birds,318.0,Insect,Stream,"Rowboat, canoe, kayak",0.3921789,False,False,False,True,True
+558,rec05,birds,324.0,Insect,Bluegrass,"Walk, footsteps",0.40953174,False,False,False,True,True
+559,rec05,birds,330.0,Insect,Bluegrass,"Walk, footsteps",0.38901967,False,False,False,True,True
+560,rec05,birds,336.0,Insect,Bluegrass,"Walk, footsteps",0.4255834,False,False,False,True,True
+561,rec05,birds,342.0,Insect,Snake,"Walk, footsteps",0.30226573,True,False,False,False,False
+562,rec05,birds,348.0,Insect,Snake,"Walk, footsteps",0.4856902,True,False,False,False,False
+563,rec05,birds,354.0,Insect,Snake,"Walk, footsteps",0.54933065,True,False,False,False,False
+564,rec05,birds,360.0,Insect,Bluegrass,"Walk, footsteps",0.33532694,False,False,False,True,True
+565,rec05,birds,366.0,Insect,Snake,Water,0.4225874,True,False,False,False,False
+566,rec05,birds,372.0,Snake,Snake,"Bird vocalization, bird call, bird song",0.22140247,True,True,False,False,False
+567,rec05,birds,378.0,Snake,Snake,"Walk, footsteps",0.46383464,True,False,False,False,False
+568,rec05,birds,384.0,Snake,Maraca,"Walk, footsteps",0.37834713,False,False,False,True,True
+569,rec05,birds,390.0,Insect,Maraca,"Walk, footsteps",0.49501702,False,False,False,True,True
+570,rec05,birds,396.0,Insect,Maraca,"Walk, footsteps",0.5869678,False,False,False,True,True
+571,rec05,birds,402.0,Insect,Shofar,"Walk, footsteps",0.5524607,False,False,False,True,True
+572,rec05,birds,408.0,Insect,Shofar,"Walk, footsteps",0.3289616,False,False,False,True,True
+573,rec05,birds,414.0,Snake,Maraca,"Walk, footsteps",0.33313802,False,False,False,True,True
+574,rec05,birds,420.0,Insect,Maraca,"Walk, footsteps",0.53319865,False,False,False,True,True
+575,rec05,birds,426.0,Insect,Snake,"Walk, footsteps",0.6285981,True,False,False,False,False
+576,rec05,birds,432.0,Cricket,Snake,"Walk, footsteps",0.43782097,True,False,False,False,False
+577,rec05,birds,438.0,Insect,Maraca,Insect,0.5905014,True,False,False,False,False
+578,rec05,birds,444.0,Insect,Maraca,"Bird vocalization, bird call, bird song",0.3580172,True,False,False,False,False
+579,rec05,birds,450.0,Insect,Maraca,Insect,0.4591303,True,False,False,False,False
+580,rec05,birds,456.0,Insect,Snake,Insect,0.49832714,True,True,False,False,False
+581,rec05,birds,462.0,Insect,Cricket,Insect,0.39715365,True,True,False,False,False
+582,rec05,birds,468.0,Cricket,Snake,Insect,0.3773735,True,True,False,False,False
+583,rec05,birds,474.0,Snake,Snake,Insect,0.45072746,True,True,False,False,False
+584,rec05,birds,480.0,Cricket,Shofar,Insect,0.3956834,True,False,False,False,False
+585,rec05,birds,486.0,Cricket,Shofar,Insect,0.38145953,True,False,False,False,False
+586,rec05,birds,492.0,Insect,Shofar,"Bird vocalization, bird call, bird song",0.31448314,True,False,False,False,False
+587,rec05,birds,498.0,Snake,Snake,"Bird vocalization, bird call, bird song",0.38897407,True,True,False,False,False
+588,rec05,birds,504.0,Insect,Maraca,"Bird vocalization, bird call, bird song",0.5064191,True,False,False,False,False
+589,rec05,birds,510.0,Cricket,Snake,"Walk, footsteps",0.63498735,True,False,False,False,False
+590,rec05,birds,516.0,Insect,Snake,"Bird vocalization, bird call, bird song",0.470312,True,True,False,False,False
+591,rec05,birds,522.0,Insect,Snake,"Bird vocalization, bird call, bird song",0.67722684,True,True,False,False,False
+592,rec05,birds,528.0,Cricket,Snake,"Walk, footsteps",0.66444457,True,False,False,False,False
+593,rec05,birds,534.0,Insect,Shofar,"Walk, footsteps",0.7826054,False,False,False,True,True
+594,rec05,birds,540.0,Insect,Snake,"Walk, footsteps",0.81466925,True,False,False,False,False
+595,rec09,industrial,0.0,Train,"Subway, metro, underground",Rail transport,0.24980259,True,True,False,False,False
+596,rec09,industrial,6.0,Vehicle,"Subway, metro, underground",Bicycle bell,0.16272354,True,False,False,True,True
+597,rec09,industrial,12.0,Music,Heavy metal,Rail transport,0.1983445,False,False,False,True,True
+598,rec09,industrial,18.0,Eruption,"Subway, metro, underground",Motor vehicle (road),0.22398525,True,False,False,True,True
+599,rec09,industrial,24.0,Sliding door,Slam,Rail transport,0.3062344,True,False,False,False,False
+600,rec09,industrial,30.0,Eruption,Whir,Motor vehicle (road),0.3569488,False,False,False,True,True
+601,rec09,industrial,36.0,Eruption,Heavy metal,Rail transport,0.35919172,False,False,False,True,True
+602,rec09,industrial,42.0,Explosion,Heavy metal,Rail transport,0.13599882,False,False,False,True,True
+603,rec09,industrial,48.0,Eruption,Roar,Motor vehicle (road),0.47462463,False,False,False,True,True
+604,rec09,industrial,54.0,Vehicle,Vibration,Rail transport,0.3417159,True,False,False,False,False
+605,rec09,industrial,60.0,Eruption,Whir,Motor vehicle (road),0.24017143,False,False,False,True,True
+606,rec09,industrial,66.0,Vehicle,Whir,Motor vehicle (road),0.3082633,True,False,False,False,False
+607,rec09,industrial,72.0,Explosion,"Subway, metro, underground",Rail transport,0.18195428,True,False,False,True,True
+608,rec09,industrial,78.0,Explosion,"Subway, metro, underground",Rail transport,0.23015146,True,False,False,True,True
+609,rec09,industrial,84.0,Vehicle,Heavy metal,Rail transport,0.14409854,True,False,False,True,True
+610,rec09,industrial,90.0,Eruption,Heavy metal,Motor vehicle (road),0.29781997,False,False,False,True,True
+611,rec09,industrial,96.0,Vehicle,"Subway, metro, underground",Motor vehicle (road),0.32350174,True,True,False,False,False
+612,rec09,industrial,102.0,Explosion,Bang,Rail transport,0.23680504,False,False,False,True,True
+613,rec09,industrial,108.0,Explosion,Roar,Car passing by,0.13857351,False,False,False,True,True
+614,rec09,industrial,114.0,Eruption,Bang,Motor vehicle (road),0.31866387,False,False,False,True,True
+615,rec09,industrial,120.0,Explosion,"Railroad car, train wagon",Rail transport,0.13967878,True,False,False,True,True
+616,rec09,industrial,126.0,Vehicle,Slam,Rail transport,0.13605031,True,False,False,True,True
+617,rec09,industrial,132.0,Eruption,Roar,Motor vehicle (road),0.240378,False,False,False,True,True
+618,rec09,industrial,138.0,Explosion,Slam,Rail transport,0.11021524,False,False,False,True,True
+619,rec09,industrial,144.0,Vehicle,Whir,Motor vehicle (road),0.16422388,True,False,False,True,True
+620,rec09,industrial,150.0,Eruption,Slam,Ship,0.24454142,False,False,False,True,True
+621,rec09,industrial,156.0,Vehicle,Whir,Motor vehicle (road),0.20436604,True,False,False,True,True
+622,rec09,industrial,162.0,Eruption,"Subway, metro, underground",Motor vehicle (road),0.32313168,True,False,False,False,False
+623,rec09,industrial,168.0,Vehicle,"Accelerating, revving, vroom",Ship,0.33932197,True,False,False,False,False
+624,rec09,industrial,174.0,Vehicle,"Railroad car, train wagon",Rail transport,0.48300052,True,True,False,False,False
+625,rec09,industrial,180.0,Explosion,Slam,Rail transport,0.27328435,False,False,False,True,True
+626,rec09,industrial,186.0,Explosion,Slam,Motor vehicle (road),0.49021378,False,False,False,True,True
+627,rec09,industrial,192.0,Eruption,Slam,Rail transport,0.44817212,False,False,False,True,True
+628,rec09,industrial,198.0,Vehicle,Whir,Motor vehicle (road),0.28863615,True,False,False,False,False
+629,rec09,industrial,204.0,Vehicle,"Subway, metro, underground",Motor vehicle (road),0.2605583,True,True,False,False,False
+630,rec09,industrial,210.0,Explosion,Slam,Motor vehicle (road),0.3596602,False,False,False,True,True
+631,rec09,industrial,216.0,Explosion,"Subway, metro, underground",Rail transport,0.40893447,True,False,False,False,False
+632,rec09,industrial,222.0,Vehicle,"Subway, metro, underground",Sliding door,0.342859,True,False,False,False,False
+633,rec09,industrial,228.0,Vehicle,"Subway, metro, underground",Rail transport,0.27384764,True,True,False,False,False
+634,rec09,industrial,234.0,Vehicle,Vibration,Rail transport,0.35988095,True,False,False,False,False
+635,rec09,industrial,240.0,Timpani,Bang,Rail transport,0.13288641,False,False,False,True,True
+636,rec09,industrial,246.0,Eruption,Heavy metal,Rail transport,0.16185808,False,False,False,True,True
+637,rec09,industrial,252.0,Eruption,Thunderstorm,Rail transport,0.2839368,False,False,False,True,True
+638,rec09,industrial,258.0,Vehicle,"Subway, metro, underground",Motor vehicle (road),0.20689358,True,True,False,False,False
+639,rec09,industrial,264.0,Explosion,"Subway, metro, underground",Rail transport,0.2643525,True,False,False,False,False
+640,rec09,industrial,270.0,Explosion,"Subway, metro, underground",Rail transport,0.39413553,True,False,False,False,False
+641,rec09,industrial,276.0,Eruption,"Subway, metro, underground",Motor vehicle (road),0.26603937,True,False,False,False,False
+642,rec09,industrial,282.0,Eruption,Whir,Rail transport,0.2640105,False,False,False,True,True
+643,rec09,industrial,288.0,Vehicle,"Subway, metro, underground",Rail transport,0.21891883,True,True,False,False,False
+644,rec09,industrial,294.0,Explosion,"Subway, metro, underground",Rail transport,0.14514396,True,False,False,True,True
+645,rec09,industrial,300.0,Eruption,"Subway, metro, underground","Boat, Water vehicle",0.16057436,True,False,False,True,True
+646,rec09,industrial,306.0,Eruption,"Subway, metro, underground",Motor vehicle (road),0.25069794,True,False,False,False,False
+647,rec09,industrial,312.0,Eruption,"Subway, metro, underground",Rail transport,0.1444089,True,False,False,True,True
+648,rec09,industrial,318.0,Eruption,Heavy metal,Motor vehicle (road),0.12587938,False,False,False,True,True
+649,rec09,industrial,324.0,Eruption,Rail transport,Motor vehicle (road),0.29484794,True,False,False,False,False
+650,rec09,industrial,330.0,Vehicle,Hair dryer,Motor vehicle (road),0.2413439,True,False,False,True,True
+651,rec09,industrial,336.0,Explosion,"Subway, metro, underground",Rail transport,0.4592917,True,False,False,False,False
+652,rec09,industrial,342.0,Explosion,Thunderstorm,Motor vehicle (road),0.25229472,False,False,False,True,True
+653,rec09,industrial,348.0,Eruption,"Subway, metro, underground",Rail transport,0.24561313,True,False,False,True,True
+654,rec09,industrial,354.0,Vehicle,Heavy metal,Rail transport,0.2748331,True,False,False,False,False
+655,rec09,industrial,360.0,Eruption,"Subway, metro, underground",Rail transport,0.15678968,True,False,False,True,True
+656,rec09,industrial,366.0,Eruption,"Subway, metro, underground",Motor vehicle (road),0.14706317,True,False,False,True,True
+657,rec09,industrial,372.0,Eruption,Rumble,Rail transport,0.47578543,False,False,False,True,True
+658,rec09,industrial,378.0,Eruption,"Subway, metro, underground",Motor vehicle (road),0.20180283,True,False,False,True,True
+659,rec09,industrial,384.0,Vehicle,"Subway, metro, underground",Rail transport,0.39330792,True,True,False,False,False
+660,rec09,industrial,390.0,Vehicle,"Subway, metro, underground",Train wheels squealing,0.15446831,True,True,False,False,False
+661,rec09,industrial,396.0,Eruption,"Subway, metro, underground",Motor vehicle (road),0.2081841,True,False,False,True,True
+662,rec09,industrial,402.0,Explosion,"Subway, metro, underground",Train wheels squealing,0.24420418,True,False,False,True,True
+663,rec09,industrial,408.0,Eruption,Slam,Rail transport,0.3084884,False,False,False,True,True
+664,rec09,industrial,414.0,Sliding door,"Subway, metro, underground",Rail transport,0.10005573,True,False,False,True,True
+665,rec09,industrial,420.0,Sliding door,"Subway, metro, underground",Sliding door,0.085020944,True,False,True,False,True
+666,rec09,industrial,426.0,Vehicle,"Subway, metro, underground",Rail transport,0.21948534,True,True,False,False,False
+667,rec09,industrial,432.0,Explosion,"Subway, metro, underground",Motor vehicle (road),0.48595202,True,False,False,False,False
+668,rec09,industrial,438.0,Eruption,Heavy metal,Rail transport,0.39035165,False,False,False,True,True
+669,rec09,industrial,444.0,Eruption,"Subway, metro, underground",Motor vehicle (road),0.26117402,True,False,False,False,False
+670,rec09,industrial,450.0,Sliding door,"Subway, metro, underground",Rail transport,0.33066234,True,False,False,False,False
+671,rec09,industrial,456.0,Explosion,"Subway, metro, underground",Rail transport,0.530958,True,False,False,False,False
+672,rec09,industrial,462.0,Sliding door,Heavy metal,Rail transport,0.09324232,False,False,True,False,True
+673,rec09,industrial,468.0,Eruption,Explosion,Rail transport,0.3939379,True,False,False,False,False
+674,rec09,industrial,474.0,Eruption,"Subway, metro, underground",Rail transport,0.11380795,True,False,False,True,True
+675,rec09,industrial,480.0,Train,Slam,Rail transport,0.15512577,True,False,False,True,True
+676,rec09,industrial,486.0,Eruption,Heavy metal,Ship,0.46276084,False,False,False,True,True
+677,rec09,industrial,492.0,Eruption,Heavy metal,Rail transport,0.12682162,False,False,False,True,True
+678,rec09,industrial,498.0,Explosion,"Railroad car, train wagon",Rail transport,0.3362107,True,False,False,False,False
+679,rec09,industrial,504.0,Eruption,Slam,Rail transport,0.20252812,False,False,False,True,True
+680,rec09,industrial,510.0,Sliding door,Slam,Rail transport,0.19849145,True,False,False,True,True
+681,rec09,industrial,516.0,Eruption,Bang,Rail transport,0.20704065,False,False,False,True,True
+682,rec09,industrial,522.0,Eruption,Slam,Rail transport,0.18940775,False,False,False,True,True
+683,rec09,industrial,528.0,Explosion,Slam,Rail transport,0.16332003,False,False,False,True,True
+684,rec09,industrial,534.0,Explosion,"Subway, metro, underground",Rail transport,0.2127544,True,False,False,True,True
+685,rec09,industrial,540.0,Vehicle,"Subway, metro, underground",Rail transport,0.19316937,True,True,False,False,False
+686,rec09,industrial,546.0,Vehicle,Whir,Rail transport,0.23019046,True,False,False,True,True
+687,rec09,industrial,552.0,Vehicle,"Subway, metro, underground",Motor vehicle (road),0.27818516,True,True,False,False,False
+688,rec09,industrial,558.0,Vehicle,Whir,Motor vehicle (road),0.3781966,True,False,False,False,False
+689,rec09,industrial,564.0,Vehicle,Hammer,Motor vehicle (road),0.2168304,True,False,False,True,True
+690,rec09,industrial,570.0,Vehicle,Whir,Motor vehicle (road),0.33498585,True,False,False,False,False
+691,rec09,industrial,576.0,Vehicle,"Subway, metro, underground","Accelerating, revving, vroom",0.15573156,True,False,False,True,True
+692,rec09,industrial,582.0,Eruption,"Subway, metro, underground",Motor vehicle (road),0.28271654,True,False,False,False,False
+693,rec09,industrial,588.0,Vehicle,"Subway, metro, underground",Rail transport,0.21681708,True,True,False,False,False
+694,rec09,industrial,594.0,Wind noise (microphone),Whir,"Accelerating, revving, vroom",0.2653599,False,False,False,True,True
+695,rec09,industrial,600.0,Eruption,Roar,Engine starting,0.31470865,False,False,False,True,True
+696,rec09,industrial,606.0,Eruption,Heavy metal,Motor vehicle (road),0.22463207,False,False,False,True,True
+697,rec09,industrial,612.0,Explosion,Bang,Car passing by,0.15285599,False,False,False,True,True
+698,rec09,industrial,618.0,Vehicle,"Subway, metro, underground",Motor vehicle (road),0.15781969,True,True,False,False,False
+699,rec09,industrial,624.0,Vehicle,Vibration,Rail transport,0.3573813,True,False,False,False,False
+700,rec09,industrial,630.0,Explosion,Bang,Rail transport,0.29556146,False,False,False,True,True
+701,rec09,industrial,636.0,Vehicle,Heavy metal,Rail transport,0.27345952,True,False,False,False,False
+702,rec09,industrial,642.0,Sliding door,Slam,Rail transport,0.34602958,True,False,False,False,False
+703,rec09,industrial,648.0,Eruption,"Subway, metro, underground",Motor vehicle (road),0.31857318,True,False,False,False,False
+704,rec09,industrial,654.0,Eruption,Train wheels squealing,Motor vehicle (road),0.14346829,True,False,False,True,True
+705,rec09,industrial,660.0,Eruption,Roar,Rail transport,0.27493042,False,False,False,True,True
+706,rec09,industrial,666.0,Vehicle,Vacuum cleaner,Motor vehicle (road),0.3190409,True,False,False,False,False
+707,rec09,industrial,672.0,Vehicle,Whir,Rail transport,0.32478175,True,False,False,False,False
+708,rec09,industrial,678.0,Eruption,Whir,Rail transport,0.24419756,False,False,False,True,True
+709,rec09,industrial,684.0,Vehicle,Slam,Motor vehicle (road),0.14874355,True,False,False,True,True
+710,rec09,industrial,690.0,Eruption,Roar,Motor vehicle (road),0.3166823,False,False,False,True,True
+711,rec09,industrial,696.0,Music,Heavy metal,Rail transport,0.11892132,False,False,False,True,True
+712,rec09,industrial,702.0,Vehicle,"Subway, metro, underground",Motor vehicle (road),0.18197717,True,True,False,False,False
+713,rec09,industrial,708.0,Eruption,"Subway, metro, underground",Rail transport,0.17531627,True,False,False,True,True
+714,rec09,industrial,714.0,Eruption,Eruption,Motor vehicle (road),0.31190693,True,False,False,False,False
+715,rec09,industrial,720.0,Sliding door,Slam,Motor vehicle (road),0.23364368,True,False,False,True,True
+716,rec09,industrial,726.0,Vehicle,Whir,Civil defense siren,0.23037343,False,False,False,True,True
+717,rec09,industrial,732.0,Vehicle,Whir,Rail transport,0.43162394,True,False,False,False,False
+718,rec09,industrial,738.0,Vehicle,Whir,Motor vehicle (road),0.1944943,True,False,False,True,True
+719,rec09,industrial,744.0,Sliding door,Slam,Rail transport,0.12128994,True,False,False,True,True
+720,rec09,industrial,750.0,Vehicle,Slam,Car passing by,0.1975127,True,False,False,True,True
+721,rec09,industrial,756.0,Vehicle,Whir,Emergency vehicle,0.27039826,True,False,False,False,False
+722,rec09,industrial,762.0,Eruption,Eruption,Civil defense siren,0.2659156,True,False,False,False,False
+723,rec09,industrial,768.0,Eruption,Thunderstorm,Motor vehicle (road),0.65145713,False,False,False,True,True
+724,rec09,industrial,774.0,Eruption,Roar,Motor vehicle (road),0.46443653,False,False,False,True,True
+725,rec09,industrial,780.0,Eruption,"Fixed-wing aircraft, airplane",Civil defense siren,0.27800685,False,False,False,True,True
+726,rec09,industrial,786.0,Eruption,"Subway, metro, underground",Civil defense siren,0.47966993,False,False,False,True,True
+727,rec09,industrial,792.0,Eruption,"Fixed-wing aircraft, airplane",Artillery fire,0.5899647,True,False,False,False,False
+728,rec09,industrial,798.0,Eruption,Wind noise (microphone),Emergency vehicle,0.51839715,False,False,False,True,True
+729,rec09,industrial,804.0,Eruption,Roar,Civil defense siren,0.75897187,False,False,False,True,True
+730,rec09,industrial,810.0,Eruption,Wind noise (microphone),Artillery fire,0.4169063,True,False,False,False,False
+731,rec09,industrial,816.0,Eruption,Wind noise (microphone),Civil defense siren,0.7607713,False,False,False,True,True
+732,rec09,industrial,822.0,Eruption,Roar,Eruption,0.48438182,True,False,False,False,False
+733,rec09,industrial,828.0,Eruption,Wind noise (microphone),Civil defense siren,0.721997,False,False,False,True,True
+734,rec09,industrial,834.0,Eruption,Wind noise (microphone),Motor vehicle (road),0.5749788,False,False,False,True,True
+735,rec09,industrial,840.0,Eruption,Thunderstorm,Eruption,0.7505575,True,False,False,False,False
+736,rec09,industrial,846.0,Eruption,Wind noise (microphone),Artillery fire,0.77320236,True,False,False,False,False
+737,rec09,industrial,852.0,Eruption,Bang,Motor vehicle (road),0.61182785,False,False,False,True,True
+738,rec09,industrial,858.0,Eruption,Roar,Motor vehicle (road),0.7270372,False,False,False,True,True
+739,rec09,industrial,864.0,Eruption,Roar,Vehicle,0.5310197,False,False,False,True,True
+740,rec09,industrial,870.0,Eruption,Whir,Civil defense siren,0.62041587,False,False,False,True,True
+741,rec09,industrial,876.0,Eruption,Wind noise (microphone),Civil defense siren,0.20653242,False,False,False,True,True
+742,rec08,industrial,0.0,Vehicle,"Subway, metro, underground","Subway, metro, underground",0.28284892,True,True,False,False,False
+743,rec08,industrial,6.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.2780906,True,True,False,False,False
+744,rec08,industrial,12.0,Vehicle,"Fixed-wing aircraft, airplane",Rail transport,0.34021404,True,True,False,False,False
+745,rec08,industrial,18.0,Vehicle,"Fixed-wing aircraft, airplane",Rail transport,0.27899918,True,True,False,False,False
+746,rec08,industrial,24.0,Vehicle,"Fixed-wing aircraft, airplane",Rail transport,0.20003895,True,True,False,False,False
+747,rec08,industrial,30.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.22824892,True,True,False,False,False
+748,rec08,industrial,36.0,Vehicle,"Fixed-wing aircraft, airplane",Aircraft,0.27907175,True,True,False,False,False
+749,rec08,industrial,42.0,Speech,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.4391934,True,False,False,False,False
+750,rec08,industrial,48.0,Train,"Subway, metro, underground","Subway, metro, underground",0.58962005,True,True,False,False,False
+751,rec08,industrial,54.0,Speech,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.56150544,True,False,False,False,False
+752,rec08,industrial,60.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.27902701,True,True,False,False,False
+753,rec08,industrial,66.0,Train,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.3213495,True,True,False,False,False
+754,rec08,industrial,72.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.29946738,True,True,False,False,False
+755,rec08,industrial,78.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.40070757,True,True,False,False,False
+756,rec08,industrial,84.0,Speech,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.5624989,True,False,False,False,False
+757,rec08,industrial,90.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.3316943,True,True,False,False,False
+758,rec08,industrial,96.0,Aircraft,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.23789023,True,True,False,False,False
+759,rec08,industrial,102.0,Aircraft,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.33614543,True,True,False,False,False
+760,rec08,industrial,108.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.31372228,True,True,False,False,False
+761,rec08,industrial,114.0,Vehicle,"Subway, metro, underground","Fixed-wing aircraft, airplane",0.2806943,True,True,False,False,False
+762,rec08,industrial,120.0,Speech,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.55335885,True,False,False,False,False
+763,rec08,industrial,126.0,Speech,"Fixed-wing aircraft, airplane",Emergency vehicle,0.64508647,True,False,False,False,False
+764,rec08,industrial,132.0,Speech,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.4641428,True,False,False,False,False
+765,rec08,industrial,138.0,Speech,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.52000487,True,False,False,False,False
+766,rec08,industrial,144.0,Speech,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.5815045,True,False,False,False,False
+767,rec08,industrial,150.0,Speech,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.5282999,True,False,False,False,False
+768,rec08,industrial,156.0,Speech,"Fixed-wing aircraft, airplane",Rail transport,0.46024334,True,False,False,False,False
+769,rec08,industrial,162.0,Speech,"Subway, metro, underground","Fixed-wing aircraft, airplane",0.50166935,True,False,False,False,False
+770,rec08,industrial,168.0,Vehicle,"Fixed-wing aircraft, airplane",Emergency vehicle,0.32587597,True,True,False,False,False
+771,rec08,industrial,174.0,Vehicle,"Subway, metro, underground",Rail transport,0.12799068,True,True,False,False,False
+772,rec08,industrial,180.0,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",Emergency vehicle,0.23239131,True,True,False,False,False
+773,rec08,industrial,186.0,Vehicle,"Fixed-wing aircraft, airplane",Car passing by,0.1437897,True,True,False,False,False
+774,rec08,industrial,192.0,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",Emergency vehicle,0.3047881,True,True,False,False,False
+775,rec08,industrial,198.0,Vehicle,"Fixed-wing aircraft, airplane",Emergency vehicle,0.32711908,True,True,False,False,False
+776,rec08,industrial,204.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.32468542,True,True,False,False,False
+777,rec08,industrial,210.0,Vehicle,"Fixed-wing aircraft, airplane",Emergency vehicle,0.35118127,True,True,False,False,False
+778,rec08,industrial,216.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.35742453,True,True,False,False,False
+779,rec08,industrial,222.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.31778768,True,True,False,False,False
+780,rec08,industrial,228.0,Train,"Subway, metro, underground","Subway, metro, underground",0.45064756,True,True,False,False,False
+781,rec08,industrial,234.0,Vehicle,"Fixed-wing aircraft, airplane","Subway, metro, underground",0.28110114,True,True,False,False,False
+782,rec08,industrial,240.0,Vehicle,"Fixed-wing aircraft, airplane","Subway, metro, underground",0.35914332,True,True,False,False,False
+783,rec08,industrial,246.0,Speech,"Subway, metro, underground","Fixed-wing aircraft, airplane",0.5715024,True,False,False,False,False
+784,rec08,industrial,252.0,Vehicle,"Subway, metro, underground","Fixed-wing aircraft, airplane",0.37636742,True,True,False,False,False
+785,rec08,industrial,258.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.24959005,True,True,False,False,False
+786,rec08,industrial,264.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.25998408,True,True,False,False,False
+787,rec08,industrial,270.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.173405,True,True,False,False,False
+788,rec08,industrial,276.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.28032205,True,True,False,False,False
+789,rec08,industrial,282.0,Speech,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.6334359,True,False,False,False,False
+790,rec08,industrial,288.0,Speech,"Subway, metro, underground",Rail transport,0.27602893,True,False,False,False,False
+791,rec08,industrial,294.0,Vehicle,"Subway, metro, underground","Subway, metro, underground",0.19273867,True,True,False,False,False
+792,rec08,industrial,300.0,Vehicle,"Subway, metro, underground",Emergency vehicle,0.32486495,True,True,False,False,False
+793,rec08,industrial,306.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.2632572,True,True,False,False,False
+794,rec08,industrial,312.0,Vehicle,"Fixed-wing aircraft, airplane","Fixed-wing aircraft, airplane",0.38562024,True,True,False,False,False
+795,rec08,industrial,318.0,Vehicle,"Subway, metro, underground",Rail transport,0.18251465,True,True,False,False,False
+796,rec08,industrial,324.0,Speech,"Subway, metro, underground",Rail transport,0.45991516,True,False,False,False,False
+797,rec03,birds,0.0,Bird,Bird,"Bird vocalization, bird call, bird song",0.69214237,True,True,False,False,False
+798,rec03,birds,6.0,Bird,Bird,"Bird vocalization, bird call, bird song",0.18716192,True,True,False,False,False
+799,rec03,birds,12.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.33967626,True,True,False,False,False
+800,rec03,birds,18.0,Train,Bicycle,Rail transport,0.3008135,True,True,False,False,False
+801,rec03,birds,24.0,Train,"Subway, metro, underground",Rail transport,0.59683627,True,True,False,False,False
+802,rec03,birds,30.0,Vehicle,"Subway, metro, underground",Rail transport,0.45709583,True,True,False,False,False
+803,rec03,birds,36.0,Bird,"Chirp, tweet",Car passing by,0.22258611,False,False,False,True,True
+804,rec03,birds,42.0,"Chirp, tweet",Bird,Car passing by,0.26937187,False,False,False,True,True
+805,rec03,birds,48.0,"Chirp, tweet",Ambulance (siren),Car passing by,0.39539638,False,False,False,True,True
+806,rec03,birds,54.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.58966815,True,False,False,False,False
+807,rec03,birds,60.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.5805983,True,False,False,False,False
+808,rec03,birds,66.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.7420265,True,False,False,False,False
+809,rec03,birds,72.0,Animal,Bird,"Bird vocalization, bird call, bird song",0.18181802,True,False,False,True,True
+810,rec03,birds,78.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.69780743,True,False,False,False,False
+811,rec03,birds,84.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.5406798,True,False,False,False,False
+812,rec03,birds,90.0,Field recording,Whir,Car passing by,0.17959811,False,False,False,True,True
+813,rec03,birds,96.0,Bird,"Bird vocalization, bird call, bird song",Car passing by,0.4347266,True,False,False,False,False
+814,rec03,birds,102.0,"Bird vocalization, bird call, bird song",Bird,"Bird vocalization, bird call, bird song",0.46155384,True,True,False,False,False
+815,rec03,birds,108.0,"Bird vocalization, bird call, bird song",Bird,"Bird vocalization, bird call, bird song",0.58795404,True,True,False,False,False
+816,rec03,birds,114.0,Bird,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.13318509,True,False,False,True,True
+817,rec03,birds,120.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.69319195,True,False,False,False,False
+818,rec03,birds,126.0,"Chirp, tweet",Bird,Car passing by,0.39353985,False,False,False,True,True
+819,rec03,birds,132.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.28622183,True,False,False,False,False
+820,rec03,birds,138.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.421118,True,False,False,False,False
+821,rec03,birds,144.0,Bird,"Chirp, tweet",Car passing by,0.19272722,False,False,False,True,True
+822,rec03,birds,150.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.5450419,True,False,False,False,False
+823,rec03,birds,156.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.67937464,True,False,False,False,False
+824,rec03,birds,162.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.59324026,True,False,False,False,False
+825,rec03,birds,168.0,Bird,"Bird vocalization, bird call, bird song",Car passing by,0.5180138,True,False,False,False,False
+826,rec03,birds,174.0,"Chirp, tweet","Fixed-wing aircraft, airplane",Car passing by,0.28449574,True,False,False,False,False
+827,rec03,birds,180.0,Bird,"Chirp, tweet",Car passing by,0.345608,False,False,False,True,True
+828,rec03,birds,186.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.40420404,True,False,False,False,False
+829,rec03,birds,192.0,Bird,"Chirp, tweet",Car passing by,0.24794824,False,False,False,True,True
+830,rec03,birds,198.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.5088119,True,False,False,False,False
+831,rec03,birds,204.0,Vehicle,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.105185315,True,False,False,True,True
+832,rec03,birds,210.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.619848,True,False,False,False,False
+833,rec03,birds,216.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.5552554,True,False,False,False,False
+834,rec03,birds,222.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.706078,True,True,False,False,False
+835,rec03,birds,228.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.63365483,True,False,False,False,False
+836,rec03,birds,234.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.7062209,True,False,False,False,False
+837,rec03,birds,240.0,Animal,"Domestic animals, pets","Bird vocalization, bird call, bird song",0.3144094,False,False,False,True,True
+838,rec03,birds,246.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.5923441,True,False,False,False,False
+839,rec03,birds,252.0,"Chirp, tweet","Fixed-wing aircraft, airplane",Car passing by,0.26784116,True,False,False,False,False
+840,rec03,birds,258.0,Vehicle,"Fixed-wing aircraft, airplane",Car passing by,0.29576606,True,True,False,False,False
+841,rec03,birds,264.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.57682085,True,False,False,False,False
+842,rec03,birds,270.0,"Chirp, tweet","Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.5572401,False,False,False,True,True
+843,rec03,birds,276.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.68230927,True,False,False,False,False
+844,rec03,birds,282.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.6478233,True,False,False,False,False
+845,rec03,birds,288.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.6533996,True,False,False,False,False
+846,rec03,birds,294.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.5698469,True,False,False,False,False
+847,rec03,birds,300.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.70672274,True,False,False,False,False
+848,rec03,birds,306.0,"Bird vocalization, bird call, bird song",Bird,"Bird vocalization, bird call, bird song",0.3546606,True,True,False,False,False
+849,rec07,birds,0.0,"Fly, housefly",Bird,Rustling leaves,0.44411156,True,False,False,False,False
+850,rec07,birds,6.0,"Chirp, tweet","Chirp, tweet","Bird vocalization, bird call, bird song",0.5201738,True,False,False,False,False
+851,rec07,birds,12.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.57014763,True,False,False,False,False
+852,rec07,birds,18.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.6668981,True,False,False,False,False
+853,rec07,birds,24.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.5122649,True,False,False,False,False
+854,rec07,birds,30.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.60271746,True,False,False,False,False
+855,rec07,birds,36.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.5661614,True,False,False,False,False
+856,rec07,birds,42.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.4707977,True,False,False,False,False
+857,rec07,birds,48.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.47080714,True,False,False,False,False
+858,rec07,birds,54.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.5217578,True,True,False,False,False
+859,rec07,birds,60.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.4189917,True,True,False,False,False
+860,rec07,birds,66.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.43951288,True,True,False,False,False
+861,rec07,birds,72.0,"Chirp, tweet","Bird vocalization, bird call, bird song",Insect,0.4933349,True,False,False,False,False
+862,rec07,birds,78.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.54386026,True,True,False,False,False
+863,rec07,birds,84.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.5254981,True,True,False,False,False
+864,rec07,birds,90.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.21170737,True,True,False,False,False
+865,rec07,birds,96.0,"Bee, wasp, etc.","Bird vocalization, bird call, bird song",Insect,0.75484085,True,True,False,False,False
+866,rec07,birds,102.0,"Fly, housefly","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.50444895,True,True,False,False,False
+867,rec07,birds,108.0,"Bee, wasp, etc.","Fly, housefly",Insect,0.8025538,True,True,False,False,False
+868,rec07,birds,114.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.3360508,True,True,False,False,False
+869,rec07,birds,120.0,"Bee, wasp, etc.","Bee, wasp, etc.","Bee, wasp, etc.",0.48095185,True,True,False,False,False
+870,rec07,birds,126.0,"Bird vocalization, bird call, bird song",Bird,Insect,0.41187158,True,True,False,False,False
+871,rec07,birds,132.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.54623425,True,True,False,False,False
+872,rec07,birds,138.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.50704604,True,True,False,False,False
+873,rec07,birds,144.0,"Bee, wasp, etc.",Chirp tone,"Bird vocalization, bird call, bird song",0.30061844,True,False,False,False,False
+874,rec07,birds,150.0,"Bird vocalization, bird call, bird song",Chirp tone,"Bird vocalization, bird call, bird song",0.30115882,True,False,False,False,False
+875,rec07,birds,156.0,"Bee, wasp, etc.",Chirp tone,"Bird vocalization, bird call, bird song",0.46508476,True,False,False,False,False
+876,rec07,birds,162.0,"Fly, housefly","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.49547923,True,True,False,False,False
+877,rec07,birds,168.0,"Chirp, tweet","Bee, wasp, etc.",Insect,0.250181,True,False,False,False,False
+878,rec07,birds,174.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.5383918,True,False,False,False,False
+879,rec07,birds,180.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.6292166,True,False,False,False,False
+880,rec07,birds,186.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.52155787,True,False,False,False,False
+881,rec07,birds,192.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.58235806,True,False,False,False,False
+882,rec07,birds,198.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.6525848,True,False,False,False,False
+883,rec07,birds,204.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.4240162,True,False,False,False,False
+884,rec07,birds,210.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.70045185,True,False,False,False,False
+885,rec07,birds,216.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.6402728,True,False,False,False,False
+886,rec07,birds,222.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.38471028,True,False,False,False,False
+887,rec07,birds,228.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.5406581,True,False,False,False,False
+888,rec07,birds,234.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.60213166,True,True,False,False,False
+889,rec07,birds,240.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.28224656,True,False,False,False,False
+890,rec07,birds,246.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.56256735,True,False,False,False,False
+891,rec07,birds,252.0,"Chirp, tweet",Chirp tone,Single-lens reflex camera,0.4714446,False,False,False,True,True
+892,rec07,birds,258.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.34382078,True,False,False,False,False
+893,rec07,birds,264.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.46499673,True,True,False,False,False
+894,rec07,birds,270.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.3968335,True,False,False,False,False
+895,rec07,birds,276.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.68946254,True,False,False,False,False
+896,rec07,birds,282.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.48013458,True,True,False,False,False
+897,rec07,birds,288.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.28434286,True,True,False,False,False
+898,rec07,birds,294.0,"Bird vocalization, bird call, bird song","Chirp, tweet","Bird vocalization, bird call, bird song",0.489964,True,False,False,False,False
+899,rec07,birds,300.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.34012723,True,False,False,False,False
+900,rec07,birds,306.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.2895604,True,False,False,False,False
+901,rec07,birds,312.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",Lawn mower,0.35991037,True,False,False,False,False
+902,rec07,birds,318.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.46742263,True,False,False,False,False
+903,rec07,birds,324.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.65423864,True,False,False,False,False
+904,rec07,birds,330.0,"Chirp, tweet","Bird vocalization, bird call, bird song",Lawn mower,0.46167424,False,False,False,True,True
+905,rec07,birds,336.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.4574328,True,True,False,False,False
+906,rec07,birds,342.0,"Chirp, tweet","Bird vocalization, bird call, bird song",Insect,0.61769825,True,False,False,False,False
+907,rec07,birds,348.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.51773757,True,False,False,False,False
+908,rec07,birds,354.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.46817344,True,False,False,False,False
+909,rec07,birds,360.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.5091264,True,False,False,False,False
+910,rec07,birds,366.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.51275456,True,False,False,False,False
+911,rec07,birds,372.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.45564696,True,False,False,False,False
+912,rec07,birds,378.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.53034097,True,False,False,False,False
+913,rec10,industrial,0.0,Animal,Bicycle,"Bird vocalization, bird call, bird song",0.105899245,False,False,False,True,True
+914,rec10,industrial,6.0,Animal,"Domestic animals, pets","Bird vocalization, bird call, bird song",0.14271806,False,False,False,True,True
+915,rec10,industrial,12.0,Animal,"Domestic animals, pets","Bird vocalization, bird call, bird song",0.189728,False,False,False,True,True
+916,rec10,industrial,18.0,Animal,Wind noise (microphone),"Bird vocalization, bird call, bird song",0.15290661,False,False,False,True,True
+917,rec10,industrial,24.0,Bird,Bird,"Bird vocalization, bird call, bird song",0.16447951,True,True,False,False,False
+918,rec10,industrial,30.0,Raindrop,Crackle,"Bird vocalization, bird call, bird song",0.10200706,False,False,False,True,True
+919,rec10,industrial,36.0,Vehicle,Caw,"Bird vocalization, bird call, bird song",0.23203273,True,False,False,True,True
+920,rec10,industrial,42.0,Bird,Whir,"Bird vocalization, bird call, bird song",0.29083624,True,False,False,False,False
+921,rec10,industrial,48.0,Bird,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.18169168,True,False,False,True,True
+922,rec10,industrial,54.0,Eruption,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.22957113,False,False,False,True,True
+923,rec11,industrial,0.0,Animal,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.22753033,False,False,False,True,True
+924,rec11,industrial,6.0,Bird,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.19120513,True,False,False,True,True
+925,rec11,industrial,12.0,Bird,Bird,"Bird vocalization, bird call, bird song",0.2595066,True,True,False,False,False
+926,rec11,industrial,18.0,Owl,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.24274576,True,False,False,True,True
+927,rec11,industrial,24.0,Mouse,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.10960808,True,False,False,True,True
+928,rec11,industrial,30.0,Vehicle,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.12211078,True,False,False,True,True
+929,rec11,industrial,36.0,Owl,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.20317094,True,False,False,True,True
+930,rec11,industrial,42.0,Owl,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.3882895,True,False,False,False,False
+931,rec11,industrial,48.0,Caw,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.26325813,True,False,False,False,False
+932,rec11,industrial,54.0,Bird,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.22165088,True,False,False,True,True
+933,rec11,industrial,60.0,Bird,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.1824103,True,False,False,True,True
+934,rec11,industrial,66.0,Owl,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.22919495,True,False,False,True,True
+935,rec11,industrial,72.0,Bird,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.29996055,True,False,False,False,False
+936,rec11,industrial,78.0,Owl,Bird,"Bird vocalization, bird call, bird song",0.24631946,True,True,False,False,False
+937,rec11,industrial,84.0,Owl,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.2701396,True,False,False,False,False
+938,rec11,industrial,90.0,Bird,Bird,"Bird vocalization, bird call, bird song",0.31942728,True,True,False,False,False
+939,rec11,industrial,96.0,Owl,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.23356171,True,False,False,True,True
+940,rec11,industrial,102.0,Bird,"Railroad car, train wagon","Bird vocalization, bird call, bird song",0.28026265,True,False,False,False,False
+941,rec11,industrial,108.0,Bird,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.22065271,True,False,False,True,True
+942,rec11,industrial,114.0,Owl,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.30001017,True,False,False,False,False
+943,rec11,industrial,120.0,Owl,Bird,"Bird vocalization, bird call, bird song",0.32006764,True,True,False,False,False
+944,rec11,industrial,126.0,Owl,"Fixed-wing aircraft, airplane","Bird vocalization, bird call, bird song",0.261545,True,False,False,False,False
+945,rec06,birds,0.0,"Walk, footsteps","Walk, footsteps",Rain on surface,0.105156116,True,False,False,True,True
+946,rec06,birds,6.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.18747911,True,True,False,False,False
+947,rec06,birds,12.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.1792287,True,True,False,False,False
+948,rec06,birds,18.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.14971016,True,False,False,True,True
+949,rec06,birds,24.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.2129073,True,True,False,False,False
+950,rec06,birds,30.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.18520716,True,True,False,False,False
+951,rec06,birds,36.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.22693446,True,True,False,False,False
+952,rec06,birds,42.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.19113427,True,True,False,False,False
+953,rec06,birds,48.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.3075409,True,False,False,False,False
+954,rec06,birds,54.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.1878121,True,True,False,False,False
+955,rec06,birds,60.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.36491433,True,True,False,False,False
+956,rec06,birds,66.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.25270733,True,False,False,False,False
+957,rec06,birds,72.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.18694337,True,True,False,False,False
+958,rec06,birds,78.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.21133545,True,False,False,True,True
+959,rec06,birds,84.0,Speech,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.40156162,True,False,False,False,False
+960,rec06,birds,90.0,Speech,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.46328926,True,False,False,False,False
+961,rec06,birds,96.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.20260745,True,True,False,False,False
+962,rec06,birds,102.0,Animal,"Domestic animals, pets",Rustling leaves,0.40052086,False,False,False,True,True
+963,rec06,birds,108.0,Animal,"Walk, footsteps","Walk, footsteps",0.20943029,True,False,False,True,True
+964,rec06,birds,114.0,Speech,"Bird vocalization, bird call, bird song","Walk, footsteps",0.58152175,False,False,False,True,True
+965,rec06,birds,120.0,Animal,"Domestic animals, pets","Walk, footsteps",0.31052527,False,False,False,True,True
+966,rec06,birds,126.0,Speech,"Bird vocalization, bird call, bird song","Walk, footsteps",0.5767629,False,False,False,True,True
+967,rec06,birds,132.0,Animal,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.18295605,True,False,False,True,True
+968,rec06,birds,138.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.3040321,True,True,False,False,False
+969,rec06,birds,144.0,Owl,Bird,"Bird vocalization, bird call, bird song",0.12156154,True,True,False,False,False
+970,rec06,birds,150.0,Bird,"Chirp, tweet","Bird vocalization, bird call, bird song",0.15060364,True,False,False,True,True
+971,rec06,birds,156.0,Speech,"Walk, footsteps",Rustling leaves,0.09471017,False,False,True,False,True
+972,rec06,birds,162.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.17530246,True,True,False,False,False
+973,rec06,birds,168.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.1726386,True,True,False,False,False
+974,rec06,birds,174.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.23935053,True,True,False,False,False
+975,rec06,birds,180.0,Animal,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.22994447,True,False,False,True,True
+976,rec06,birds,186.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.17822625,True,True,False,False,False
+977,rec06,birds,192.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.13235657,True,True,False,False,False
+978,rec06,birds,198.0,Animal,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.11718791,True,False,False,True,True
+979,rec06,birds,204.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.2015316,True,True,False,False,False
+980,rec06,birds,210.0,Animal,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.13009699,True,False,False,True,True
+981,rec06,birds,216.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.17044817,True,True,False,False,False
+982,rec06,birds,222.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.26712984,True,True,False,False,False
+983,rec06,birds,228.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.22961915,True,True,False,False,False
+984,rec06,birds,234.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.17991373,True,False,False,True,True
+985,rec06,birds,240.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.18120907,True,True,False,False,False
+986,rec06,birds,246.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.26559335,True,True,False,False,False
+987,rec06,birds,252.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.40512785,True,False,False,False,False
+988,rec06,birds,258.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.26614138,True,True,False,False,False
+989,rec06,birds,264.0,"Chirp, tweet",Bird,"Bird vocalization, bird call, bird song",0.3757908,True,False,False,False,False
+990,rec06,birds,270.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.2688864,True,True,False,False,False
+991,rec06,birds,276.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.47939134,True,True,False,False,False
+992,rec06,birds,282.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.3078391,True,True,False,False,False
+993,rec06,birds,288.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.52231604,True,True,False,False,False
+994,rec06,birds,294.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.4140536,True,False,False,False,False
+995,rec06,birds,300.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.22477889,True,False,False,True,True
+996,rec06,birds,306.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.41815203,True,False,False,False,False
+997,rec06,birds,312.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.4699296,True,True,False,False,False
+998,rec06,birds,318.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.4381375,True,True,False,False,False
+999,rec06,birds,324.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.5251922,True,True,False,False,False
+1000,rec06,birds,330.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.5162896,True,True,False,False,False
+1001,rec06,birds,336.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.6087824,True,True,False,False,False
+1002,rec06,birds,342.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.6762773,True,True,False,False,False
+1003,rec06,birds,348.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.57258356,True,True,False,False,False
+1004,rec06,birds,354.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.68001467,True,False,False,False,False
+1005,rec06,birds,360.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.61333096,True,False,False,False,False
+1006,rec06,birds,366.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.49116609,True,False,False,False,False
+1007,rec06,birds,372.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.42346594,True,False,False,False,False
+1008,rec06,birds,378.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.3263071,True,False,False,False,False
+1009,rec06,birds,384.0,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.30936325,True,True,False,False,False
+1010,rec06,birds,390.0,"Chirp, tweet","Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.5167795,True,False,False,False,False
+1011,rec06,birds,396.0,"Chirp, tweet","Chirp, tweet","Bird vocalization, bird call, bird song",0.27137974,True,False,False,False,False
+1012,rec12,industrial,0.0,Speech,Whir,"Bird vocalization, bird call, bird song",0.0809432,False,False,True,False,True
+1013,rec12,industrial,6.0,Vehicle,"Railroad car, train wagon",Rail transport,0.1784368,True,True,False,False,False
+1014,rec12,industrial,12.0,Speech,Whir,Rail transport,0.15566714,False,False,False,True,True
+1015,rec12,industrial,18.0,Wind chime,Whir,"Subway, metro, underground",0.057044044,False,False,True,False,True
+1016,rec12,industrial,24.0,Vehicle,Whir,Rail transport,0.17312005,True,False,False,True,True
+1017,rec12,industrial,30.0,Eruption,Whir,"Boat, Water vehicle",0.11852474,False,False,False,True,True
+1018,rec12,industrial,36.0,Music,Whir,"Bird vocalization, bird call, bird song",0.15962397,False,False,False,True,True
+1019,rec12,industrial,42.0,Speech,Whir,Emergency vehicle,0.08464879,False,False,True,False,True
+1020,rec12,industrial,48.0,Speech,Whir,Rail transport,0.10725887,False,False,False,True,True
+1021,rec12,industrial,54.0,Vehicle,Gears,Civil defense siren,0.095914185,False,False,True,False,True
+1022,rec12,industrial,60.0,Vehicle,Gears,"Bird vocalization, bird call, bird song",0.064862385,False,False,True,False,True
+1023,rec12,industrial,66.0,Waterfall,Medium engine (mid frequency),"Bird vocalization, bird call, bird song",0.079499364,False,False,True,False,True
+1024,rec12,industrial,72.0,Rustling leaves,Chirp tone,"Bird vocalization, bird call, bird song",0.08729946,False,False,True,False,True
+1025,rec12,industrial,78.0,Vehicle,"Railroad car, train wagon","Bird vocalization, bird call, bird song",0.20713934,True,False,False,True,True
+1026,rec12,industrial,84.0,Vehicle,"Rodents, rats, mice","Bird vocalization, bird call, bird song",0.2057137,True,False,False,True,True
+1027,rec12,industrial,90.0,Bird,Chirp tone,"Bird vocalization, bird call, bird song",0.16506362,True,False,False,True,True
+1028,rec12,industrial,96.0,Bird,"Bird vocalization, bird call, bird song","Bird vocalization, bird call, bird song",0.11858845,True,True,False,False,False
+1029,rec12,industrial,102.0,Bird,Chirp tone,"Bird vocalization, bird call, bird song",0.24270003,True,False,False,True,True
+1030,rec12,industrial,108.0,Vehicle,Chirp tone,"Bird vocalization, bird call, bird song",0.15322322,False,False,False,True,True
+1031,rec12,industrial,114.0,Speech,Chirp tone,"Bird vocalization, bird call, bird song",0.26637772,False,False,False,True,True
+1032,rec12,industrial,120.0,Vehicle,Chirp tone,"Bird vocalization, bird call, bird song",0.17357473,False,False,False,True,True
+1033,rec12,industrial,126.0,Vehicle,Chirp tone,"Bird vocalization, bird call, bird song",0.118096076,False,False,False,True,True
+1034,rec12,industrial,132.0,Insect,"Chirp, tweet","Bird vocalization, bird call, bird song",0.23305568,True,False,False,True,True
+1035,rec12,industrial,138.0,Mouse,Chirp tone,"Bird vocalization, bird call, bird song",0.1464662,True,False,False,True,True
+1036,rec12,industrial,144.0,Speech,"Domestic animals, pets","Bird vocalization, bird call, bird song",0.42396522,False,False,False,True,True
+1037,rec12,industrial,150.0,Speech,Chirp tone,"Bird vocalization, bird call, bird song",0.28463158,False,False,False,True,True
+1038,rec12,industrial,156.0,Speech,"Rodents, rats, mice","Bird vocalization, bird call, bird song",0.3112953,True,False,False,False,False
+1039,rec12,industrial,162.0,Speech,"Rodents, rats, mice","Bird vocalization, bird call, bird song",0.32158595,True,False,False,False,False
+1040,rec12,industrial,168.0,Speech,Chirp tone,"Bird vocalization, bird call, bird song",0.2760387,False,False,False,True,True
+1041,rec12,industrial,174.0,Speech,"Subway, metro, underground","Bird vocalization, bird call, bird song",0.30471236,False,False,False,True,True

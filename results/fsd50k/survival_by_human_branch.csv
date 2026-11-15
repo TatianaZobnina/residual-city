@@ -1,0 +1,30 @@
+human_branch,lines,mean
+Human group actions,45,0.92
+Liquid,39,0.86
+Human voice,41,0.85
+"Domestic animals, pets",44,0.82
+Musical instrument,48,0.75
+Thunderstorm,41,0.59
+Human locomotion,35,0.57
+Engine,46,0.54
+Respiratory sounds,41,0.52
+Digestive,22,0.52
+Onomatopoeia,43,0.5
+"Livestock, farm animals, working animals",9,0.48
+Vehicle,44,0.46
+Wild animals,45,0.46
+"Domestic sounds, home sounds",42,0.44
+Bell,33,0.42
+Water,43,0.4
+Alarm,49,0.38
+Generic impact sounds,33,0.36
+Tools,29,0.36
+Explosion,35,0.32
+Glass,8,0.29
+Mechanisms,44,0.18
+Deformable shell,20,0.15
+Wind,8,0.12
+Hands,8,0.08
+Music,1,0.0
+Fire,1,0.0
+Wood,3,0.0

@@ -1,0 +1,26 @@
+human_branch,clips,residual,recognised_but_other,kept_under_noise
+Wind,36,0.75,0.22,0.56
+Glass,55,0.71,0.56,0.69
+Deformable shell,109,0.66,0.27,0.49
+Generic impact sounds,121,0.58,0.27,0.76
+Onomatopoeia,607,0.55,0.19,0.82
+Tools,110,0.53,0.31,0.73
+Human locomotion,146,0.49,0.3,0.74
+Mechanisms,245,0.49,0.2,0.82
+Liquid,193,0.44,0.31,0.86
+Digestive,66,0.44,0.38,0.73
+Hands,32,0.44,0.17,0.78
+Wild animals,137,0.43,0.01,0.87
+Water,267,0.39,0.11,0.88
+"Domestic sounds, home sounds",744,0.39,0.24,0.79
+Engine,146,0.36,0.16,0.69
+Musical instrument,772,0.36,0.09,0.64
+Human voice,719,0.34,0.08,0.76
+Alarm,156,0.33,0.13,0.81
+Human group actions,320,0.32,0.17,0.82
+Bell,141,0.3,0.07,0.86
+Vehicle,241,0.27,0.07,0.72
+Explosion,73,0.26,0.06,0.87
+"Domestic animals, pets",171,0.21,0.04,0.86
+Thunderstorm,96,0.18,0.03,0.95
+Respiratory sounds,87,0.11,0.12,0.84

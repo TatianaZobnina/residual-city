@@ -1,0 +1,18 @@
+# audio and model weights are never committed
+data/sounds
+data/wav16/
+data/wav48/
+data/recordings.csv
+checkpoints/
+out/
+*.wav
+*.mp3
+*.npy
+*.npz
+*.pt
+*.pth
+__pycache__/
+.venv/
+.DS_Store
+data/fsd50k/
+data/audioset/
